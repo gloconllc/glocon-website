@@ -6,6 +6,7 @@ import { usePathname } from "next/navigation";
 import { capabilities } from "@/lib/content";
 
 const links = [
+  { href: "/deliverables", label: "Deliverables" },
   { href: "/who-we-help", label: "Who we help" },
   { href: "/d3-visualization", label: "Data lab" },
   { href: "/insights", label: "Insights" },

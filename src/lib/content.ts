@@ -363,3 +363,72 @@ export const deliverables = [
     skills: ["Subject research", "Instructional design", "Visual explanation"],
   },
 ];
+
+// The delivery pathway: a real sequence. Each stage builds on the one before it.
+export const pathway = [
+  {
+    slug: "data-foundation",
+    stage: "Data foundation",
+    lead: "Every AI tool and dashboard is only as good as the data underneath it. We start here.",
+    items: [
+      { name: "Data structuring", what: "Messy exports, spreadsheets, and system tables reshaped into clean, related models that can be queried and trusted." },
+      { name: "Data dictionaries and catalogs", what: "Every dataset and metric documented in plain language: what it means, where it lives, who owns it, and how it is calculated." },
+      { name: "Data governance", what: "Ownership, access rules, approval paths, and shared definitions that keep every department measuring the same way." },
+      { name: "Data infrastructure", what: "Connectors, pipelines, and a central reporting layer that join many systems into one source of truth." },
+      { name: "Data integrity", what: "Validation rules, duplicate detection, reconciliation, and anomaly flags so numbers hold up when leadership asks." },
+    ],
+    skills: ["Data modeling", "Metric design", "Pipeline engineering", "Quality assurance"],
+  },
+  {
+    slug: "ai-strategy",
+    stage: "AI strategy and enablement",
+    lead: "Once the data is ready, we help your team put AI to work safely, starting with the wins that pay back fastest.",
+    items: [
+      { name: "AI readiness assessment", what: "Staff surveys, department interviews, and an evidence-labeled readiness score with a clear action plan." },
+      { name: "Opportunity prioritization", what: "Every use case scored for value and effort, sorted into quick wins and long-term changes, and sequenced into delivery waves." },
+      { name: "Organization-wide rollout", what: "A managed AI workspace with connectors, permissions, branded templates, and written guardrails." },
+      { name: "Training and adoption", what: "Hands-on bootcamps, weekly sessions, office hours, and role-based guides so people use the tools well." },
+      { name: "Workflow automation and agents", what: "Recurring reports, digests, approvals, and triage that run on their own, with a person approving what matters." },
+    ],
+    skills: ["Readiness frameworks", "ROI modeling", "Prompt and agent design", "Change management"],
+  },
+  {
+    slug: "cyber-strategy",
+    stage: "Cybersecurity strategy",
+    lead: "More data and more AI mean more to protect. We build the controls in, not on.",
+    items: [
+      { name: "Security governance", what: "Policies, roles, and an operating rhythm that leadership can see and auditors can follow." },
+      { name: "Access and identity controls", what: "Role-based access, multifactor sign-in, and least-privilege rules across every system and AI tool." },
+      { name: "AI and data guardrails", what: "Clear rules for what data AI may touch, what stays read-only, and where a human must approve." },
+      { name: "Awareness training", what: "Phishing simulations and short, practical training that changes behavior across the whole team." },
+      { name: "Compliance readiness", what: "Controls mapped to the frameworks your industry answers to, with evidence ready before anyone asks." },
+    ],
+    skills: ["Risk assessment", "Identity management", "Policy writing", "Compliance mapping"],
+  },
+  {
+    slug: "vendor-selection",
+    stage: "Vendor and technology selection",
+    lead: "The right product beats the most popular one. We find it, negotiate it, and make it work for you.",
+    items: [
+      { name: "Needs definition", what: "Requirements written from how your people actually work, not from a vendor's feature list." },
+      { name: "Market scan and comparison", what: "Side-by-side evaluations of products and services on cost, fit, security, and support." },
+      { name: "Contract and renewal support", what: "Pricing, terms, and renewal timing reviewed so you pay for what you use." },
+      { name: "Implementation oversight", what: "Vendor work managed against clear milestones, so the product goes live as promised." },
+      { name: "Ongoing vendor management", what: "Performance reviews and relationship management that keep partners accountable." },
+    ],
+    skills: ["Requirements analysis", "Procurement", "Negotiation", "Project management"],
+  },
+];
+
+// Opportunities we find in a typical readiness assessment, by function. Generic by design.
+export const opportunities = [
+  { area: "Marketing", items: ["ROI dashboards with drafted variance commentary", "Social captions, alt text, and scheduling", "Paid media pacing alerts", "Plain-language questions over approved datasets", "Brand-voice assistant grounded in your playbook"] },
+  { area: "Sales and partnerships", items: ["Automated partner value report cards", "Invoicing and collections sequencing", "Engagement scoring across channels", "Prospect research and tailored deck assembly", "Inbox triage with approval"] },
+  { area: "Operations and services", items: ["Roadmap and business case drafting", "Meeting notes with action items and approval routing", "Single initiative tracker with risk summaries", "Standard post-project recaps"] },
+  { area: "Events and scheduling", items: ["Daily email task digests", "One self-updating task list from email and calendars", "Contract intake that pre-fills your CRM", "Multi-source monthly report assembly"] },
+  { area: "Human resources", items: ["Performance review drafting and routing", "Onboarding checklists and communications", "Policy assistant that answers with citations", "Record discrepancy checks across systems"] },
+  { area: "Finance", items: ["Month-end tie-outs mapped to templates", "Variance analysis with first-draft commentary", "Invoice policy and documentation pre-checks", "Read-only anomaly detection on daily reviews"] },
+  { area: "Technology and data", items: ["Ticket triage and deployment tracking agents", "Survey results moved from PDFs into dashboards", "One executive value view across departments", "A data catalog with shared definitions"] },
+];
+
+export const aiPlatforms = ["Claude", "ChatGPT", "Microsoft Copilot", "Google Gemini", "Perplexity"];

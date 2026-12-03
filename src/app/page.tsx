@@ -4,7 +4,7 @@ import Counter from "@/components/Counter";
 import MiniViz from "@/components/MiniViz";
 import SegmentDotPlot from "@/components/charts/SegmentDotPlot";
 import { Eyebrow, SectionHead, CtaBand } from "@/components/ui";
-import { capabilities, results, resultsNote, steps, deliverables } from "@/lib/content";
+import { capabilities, results, resultsNote, steps, pathway } from "@/lib/content";
 import { insights } from "@/lib/insights";
 
 const sizes = [
@@ -95,19 +95,20 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Deliverables */}
+      {/* Delivery pathway */}
       <section className="dark band">
         <div className="wrap">
-          <SectionHead eyebrow="What we produce" title="From readiness assessment to board-ready story" lead="The same work our founders lead every week, available to your organization." />
-          <div className="grid-3">
-            {deliverables.slice(0, 6).map((d) => (
-              <div key={d.title} className="card" style={{ display: "grid", gap: 12, alignContent: "start" }}>
-                <h3 className="t-title">{d.title}</h3>
-                <p className="muted">{d.what}</p>
-              </div>
+          <SectionHead eyebrow="What we deliver" title="Data first. Then AI, security, and the right partners." lead="Start at any stage. Each one makes the next one stronger." />
+          <div className="grid-4">
+            {pathway.map((p, i) => (
+              <Link key={p.slug} href={`/deliverables#${p.slug}`} className="card" style={{ display: "grid", gap: 12, alignContent: "start" }}>
+                <p className="t-label">Stage {i + 1}</p>
+                <h3 className="t-title">{p.stage}</h3>
+                <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 4 }}>{p.items.map((it) => <li key={it.name} className="muted">{it.name}</li>)}</ul>
+              </Link>
             ))}
           </div>
-          <p style={{ marginTop: 32 }}><Link href="/services#deliverables" className="btn btn-secondary">See all deliverables and skills</Link></p>
+          <p style={{ marginTop: 32 }}><Link href="/deliverables" className="btn btn-secondary">See every deliverable and opportunity</Link></p>
         </div>
       </section>
 

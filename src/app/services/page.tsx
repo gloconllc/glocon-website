@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { PageHero, CtaBand } from "@/components/ui";
-import { capabilities, compliance, deliverables } from "@/lib/content";
+import { capabilities, compliance } from "@/lib/content";
 
 export const metadata: Metadata = {
   title: "Services: business intelligence, data, AI, and cybersecurity consulting",
@@ -36,21 +36,11 @@ export default function Services() {
               </div>
             </article>
           ))}
-          <div id="deliverables" style={{ display: "grid", gap: 24, marginTop: 48, scrollMarginTop: 96 }}>
-            <div style={{ display: "grid", gap: 12, maxWidth: 760 }}>
-              <p className="t-label">What we produce</p>
-              <h2 className="t-display">The deliverables, and the skills behind them</h2>
-              <p className="muted">These are the kinds of work our founders have built and presented. Each one combines several skills, and we bring all of them to your project.</p>
-            </div>
-            <div className="grid-3">
-              {deliverables.map((d) => (
-                <div key={d.title} className="card" style={{ display: "grid", gap: 12, alignContent: "start" }}>
-                  <h3 className="t-title">{d.title}</h3>
-                  <p className="muted">{d.what}</p>
-                  <div style={{ display: "flex", flexWrap: "wrap", gap: 6 }}>{d.skills.map((k) => <span key={k} className="tag">{k}</span>)}</div>
-                </div>
-              ))}
-            </div>
+          <div id="deliverables" className="plate" style={{ display: "grid", gap: 12, marginTop: 48, scrollMarginTop: 96 }}>
+            <p className="t-label">What we deliver</p>
+            <h2 className="t-title">Data foundation, AI strategy, cybersecurity, and vendor selection</h2>
+            <p className="muted">See the full path, the opportunities we find in each department, and the reports and tools we produce.</p>
+            <p><a href="/deliverables" className="btn btn-secondary">View deliverables</a></p>
           </div>
           <div className="plate" style={{ display: "grid", gap: 16 }}>
             <p className="t-label">Compliance experience</p>
