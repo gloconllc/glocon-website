@@ -4,6 +4,7 @@
 export const contacts = [
   {
     name: "John Picou",
+    linkedin: "https://www.linkedin.com/in/johnpicou/",
     role: "Co-founder, BI, data, and AI",
     phone: "949-309-1826",
     phoneHref: "tel:9493091826",
@@ -157,6 +158,7 @@ export const people = [
   },
   {
     name: "Michael Stewart",
+    linkedin: "https://www.linkedin.com/in/michaelstewart2/",
     tags: ["Co-founder", "Cybersecurity and risk"],
     short:
       "Michael brings more than 20 years in information technology, including six years leading IT security at a national telecommunications provider. He is a Certified Third Party Risk Professional.",

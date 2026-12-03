@@ -52,6 +52,7 @@ const orgJsonLd = {
       name: "GloCon Solutions, LLC",
       alternateName: "GloCon Solutions",
       url: SITE,
+      logo: `${SITE}/glocon-mark.png`,
       description:
         "Minority-owned consultancy in Laguna Beach, California, specializing in business intelligence, data architecture and governance, AI strategy and enablement, cybersecurity strategy, and vendor selection.",
       slogan: "Data you can decide on.",
@@ -70,6 +71,7 @@ const orgJsonLd = {
       jobTitle: "Co-founder, Business Intelligence, Data, and AI",
       worksFor: { "@id": `${SITE}/#organization` },
       url: `${SITE}/experience`,
+      sameAs: ["https://www.linkedin.com/in/johnpicou/"],
       email: "John.Picou@gloconsolutions.com",
       knowsAbout: ["Business intelligence", "Data architecture", "Data governance", "AI strategy", "AI enablement", "Tourism analytics", "Economic impact analysis"],
       memberOf: { "@type": "Organization", name: "Travel and Tourism Research Association (TTRA)", description: "Board of Directors" },
@@ -87,6 +89,7 @@ const orgJsonLd = {
       jobTitle: "Co-founder, Cybersecurity and Risk",
       worksFor: { "@id": `${SITE}/#organization` },
       url: `${SITE}/experience`,
+      sameAs: ["https://www.linkedin.com/in/michaelstewart2/"],
       email: "Michael.stewart@gloconsolutions.com",
       knowsAbout: ["Cybersecurity", "IT security leadership", "Third-party risk management", "IT governance", "Release management"],
       hasCredential: { "@type": "EducationalOccupationalCredential", name: "Certified Third Party Risk Professional (CTPRP)" },

@@ -22,6 +22,7 @@ export default function Leadership() {
           {people.map((p) => (
             <article key={p.name} className="card" style={{ display: "grid", gap: 16, alignContent: "start" }}>
               <h2 className="t-heading">{p.name}</h2>
+              {p.linkedin && <p><a href={p.linkedin} className="text-link" target="_blank" rel="noopener noreferrer">{p.name} on LinkedIn</a></p>}
               <div style={{ display: "flex", flexWrap: "wrap", gap: 8 }}>
                 {p.tags.map((t) => <span key={t} className="tag">{t}</span>)}
               </div>
