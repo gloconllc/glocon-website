@@ -1,0 +1,18 @@
+# GloCon Solutions
+
+> GloCon Solutions, LLC is a minority-owned consultancy in Laguna Beach, California, founded by John Picou and Michael Stewart. It specializes in business intelligence, data architecture and governance, AI strategy and enablement, cybersecurity strategy, and vendor selection, for organizations of every size.
+
+## Founders
+- John Picou: co-founder; leads business intelligence, data architecture, and AI. Board of Directors, Travel and Tourism Research Association (TTRA). Email John.Picou@gloconsolutions.com, phone 949-309-1826.
+- Michael Stewart: co-founder; leads cybersecurity and risk. Former senior manager of IT security at a national telecommunications provider (2017 to 2023). Certified Third Party Risk Professional. Email Michael.stewart@gloconsolutions.com, phone 314-514-5133.
+
+## Pages
+- [What we deliver](https://gloconsolutions.com/deliverables): data foundation, AI strategy and enablement, cybersecurity strategy, vendor and technology selection, and opportunities by department
+- [Services](https://gloconsolutions.com/services): six practices and compliance experience
+- [Who we help](https://gloconsolutions.com/who-we-help): industries served
+- [Leadership](https://gloconsolutions.com/experience): founder bios and credentials
+- [Data lab](https://gloconsolutions.com/d3-visualization): interactive examples for demand, cybersecurity, cost savings, and economic impact
+- [AI readiness self-check](https://gloconsolutions.com/ai-readiness)
+- [Insights](https://gloconsolutions.com/insights): articles on dashboards, AI readiness, automation, and choosing a consultant
+- [Capability statement](https://gloconsolutions.com/capabilities)
+- [Contact](https://gloconsolutions.com/contact)

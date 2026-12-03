@@ -28,6 +28,22 @@ const sizes = [
 
 const faqs = [
   {
+    q: "What does GloCon Solutions do?",
+    a: "GloCon Solutions is a minority-owned consultancy in Laguna Beach, California. We help organizations structure and govern their data, adopt AI safely, strengthen cybersecurity, and choose the right technology vendors, then turn that work into reporting leaders can act on.",
+  },
+  {
+    q: "Who founded GloCon Solutions?",
+    a: "John Picou and Michael Stewart. John leads business intelligence, data architecture, and AI, and serves on the Board of Directors of the Travel and Tourism Research Association. Michael leads cybersecurity and risk, with six years leading IT security at a national telecommunications provider, and is a Certified Third Party Risk Professional.",
+  },
+  {
+    q: "Can GloCon help us adopt AI safely?",
+    a: "Yes. We start with an AI readiness assessment, score every opportunity for value and effort, then roll out tools with written guardrails, permissions, and hands-on training. We work across Claude, ChatGPT, Microsoft Copilot, Google Gemini, and Perplexity.",
+  },
+  {
+    q: "Do you offer cybersecurity assessments?",
+    a: "Yes. We review controls such as multifactor sign-in, patching, backups, and access, map them to the frameworks your industry answers to, and build a plan leadership can follow and fund.",
+  },
+  {
     q: "Do you take small projects?",
     a: "Yes. Many engagements start with one report, one dashboard fix, or one automation. We scope the smallest step that answers your question, then grow only when it earns its place.",
   },

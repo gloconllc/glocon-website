@@ -10,6 +10,35 @@ export type Insight = {
 
 export const insights: Insight[] = [
   {
+    slug: "choosing-ai-data-cybersecurity-consultant",
+    title: "How to choose an AI, data, and cybersecurity consultant",
+    description:
+      "Seven questions to ask before you hire help with AI, data, or cybersecurity, and what good answers sound like.",
+    published: "2026-12-02",
+    label: "Buying guide",
+    sections: [
+      {
+        paragraphs: [
+          "AI, data, and security work are connected. An AI tool is only as reliable as the data beneath it, and every new tool adds something to protect. The right consultant sees all three together. These seven questions help you tell the difference.",
+        ],
+      },
+      { heading: "1. Do they start with your data?", paragraphs: ["Ask how they check data quality, definitions, and ownership before building anything. Good answers mention data dictionaries, validation rules, and one shared definition per metric."] },
+      { heading: "2. Can they show how they prioritize?", paragraphs: ["A strong partner scores each opportunity for value and effort, starts with quick wins, and plans larger changes in waves. Be cautious of anyone who proposes a large build before measuring readiness."] },
+      { heading: "3. How do they keep AI safe?", paragraphs: ["Look for written guardrails: what data AI may touch, what stays read-only, and where a person must approve. Ask how they train staff and who supports them after launch."] },
+      { heading: "4. Is security built in or added later?", paragraphs: ["Ask which controls they review, such as multifactor sign-in, patching, backups, and least-privilege access, and how they report progress to leadership."] },
+      { heading: "5. Are they independent of vendors?", paragraphs: ["A consultant who earns commissions on a product may not recommend the best fit. Ask how they compare options and whether they help with contracts and renewals."] },
+      { heading: "6. Will your team own the result?", paragraphs: ["You should receive documentation, definitions, and training, so the work keeps running without the consultant."] },
+      { heading: "7. Will they take a small first step?", paragraphs: ["A good partner can scope one report, one automation, or one assessment that proves value before a larger commitment."] },
+      {
+        heading: "How GloCon answers these questions",
+        paragraphs: [
+          "GloCon Solutions works in that order: data foundation first, then AI strategy, cybersecurity, and vendor selection. Our founders lead this work every day as hands-on technology and business intelligence leaders, and we start with the smallest step that answers your question.",
+        ],
+      },
+    ],
+    related: { href: "/deliverables", label: "See what we deliver" },
+  },
+  {
     slug: "executive-dashboard-questions",
     title: "Five questions to answer before you build an executive dashboard",
     description:
