@@ -64,15 +64,15 @@ export default function DemandLines({ variant = "light", compact = false }: Prop
         <text x={x(5.5)} y={H - 6} textAnchor="middle" fill={tick} style={{ font: "500 12px var(--font-mono)" }}>Year 1</text>
         <text x={x(17.5)} y={H - 6} textAnchor="middle" fill={tick} style={{ font: "500 12px var(--font-mono)" }}>Year 2</text>
 
-        <path d={mk("group")} fill="none" stroke={secondary} strokeWidth={2.5} />
-        <path d={mk("leisure")} fill="none" stroke={primary} strokeWidth={3} />
+        <path d={mk("group")} fill="none" stroke={secondary} strokeWidth={2.5} pathLength={1} className="a-line" style={{ ["--i" as string]: 1 } as React.CSSProperties} />
+        <path d={mk("leisure")} fill="none" stroke={primary} strokeWidth={3} pathLength={1} className="a-line" />
 
         {!compact && (
           <>
-            <text x={x(23) + 10} y={ly} dy="0.32em" fill={dark ? "var(--paper)" : "var(--ink)"} style={{ font: "600 14px var(--font-text)" }}>
+            <text className="a-text" x={x(23) + 10} y={ly} dy="0.32em" fill={dark ? "var(--paper)" : "var(--ink)"} style={{ ["--i" as string]: 8, font: "600 14px var(--font-text)" } as React.CSSProperties}>
               Leisure
             </text>
-            <text x={x(23) + 10} y={gy} dy="0.32em" fill={dark ? "var(--paper)" : "var(--ink)"} style={{ font: "600 14px var(--font-text)" }}>
+            <text className="a-text" x={x(23) + 10} y={gy} dy="0.32em" fill={dark ? "var(--paper)" : "var(--ink)"} style={{ ["--i" as string]: 9, font: "600 14px var(--font-text)" } as React.CSSProperties}>
               Group
             </text>
           </>

@@ -2,6 +2,7 @@ import Link from "next/link";
 import HeroField from "@/components/HeroField";
 import Counter from "@/components/Counter";
 import MiniViz from "@/components/MiniViz";
+import Reveal from "@/components/Reveal";
 import SegmentDotPlot from "@/components/charts/SegmentDotPlot";
 import { Eyebrow, SectionHead, CtaBand } from "@/components/ui";
 import { capabilities, results, resultsNote, steps, pathway } from "@/lib/content";
@@ -88,7 +89,7 @@ export default function Home() {
                   <p className="muted">{c.summary}</p>
                   <p><Link href={`/services#${c.slug}`} className="text-link">Learn more</Link></p>
                 </div>
-                <div className="practice-viz"><MiniViz kind={c.slug} /></div>
+                <div className="practice-viz"><Reveal><MiniViz kind={c.slug} /></Reveal></div>
               </article>
             ))}
           </div>
@@ -164,7 +165,7 @@ export default function Home() {
           <div className="plate" style={{ display: "grid", gap: 8 }}>
             <p className="t-title">Which visitor segments stay longest?</p>
             <p className="t-small">Sample data, average nights per stay.</p>
-            <SegmentDotPlot />
+            <Reveal><SegmentDotPlot /></Reveal>
           </div>
         </div>
       </section>

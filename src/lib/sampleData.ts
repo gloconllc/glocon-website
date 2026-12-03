@@ -34,3 +34,55 @@ export const occupancyGrid: HeatCell[] = DAYS.flatMap((_, day) =>
     return { day, month, value };
   })
 );
+
+// ---------- Cybersecurity samples (illustrative, not from any organization) ----------
+export const phishingTrend = MONTHS.map((month, i) => ({
+  i, month,
+  clickRate: round1(5 + 26 * Math.exp(-i / 3.2)),
+}));
+
+export const controlCoverage = [
+  { control: "Multifactor sign-in", before: 42, after: 98 },
+  { control: "Endpoint protection", before: 70, after: 100 },
+  { control: "Training completed", before: 48, after: 96 },
+  { control: "Patches within 14 days", before: 55, after: 92 },
+  { control: "Backups restore-tested", before: 30, after: 90 },
+  { control: "Least-privilege access", before: 35, after: 85 },
+];
+
+// Likelihood and impact on a 1 to 5 scale, before and after controls.
+export const riskShift = [
+  { risk: "Phishing", from: [5, 4], to: [2, 3] },
+  { risk: "Ransomware", from: [3, 5], to: [2, 3] },
+  { risk: "Vendor breach", from: [3, 4], to: [2, 3] },
+  { risk: "Lost device", from: [4, 3], to: [3, 1] },
+  { risk: "Cloud misconfiguration", from: [3, 3], to: [1, 2] },
+  { risk: "AI data leakage", from: [4, 4], to: [2, 2] },
+] as { risk: string; from: [number, number]; to: [number, number] }[];
+
+// ---------- Cost savings samples ----------
+export const automationHours = [
+  { workflow: "Partner report cards", hours: 32 },
+  { workflow: "Monthly board deck", hours: 24 },
+  { workflow: "Ticket triage", hours: 20 },
+  { workflow: "Meeting notes and actions", hours: 18 },
+  { workflow: "Invoice preparation", hours: 12 },
+  { workflow: "Weekly executive overview", hours: 10 },
+];
+
+export const vendorSpend = [
+  { category: "Analytics and BI tools", before: 48000, after: 31000 },
+  { category: "Collaboration suites", before: 36000, after: 28000 },
+  { category: "Security tools", before: 42000, after: 34000 },
+  { category: "AI subscriptions", before: 26000, after: 15000 },
+  { category: "Data storage", before: 18000, after: 11000 },
+];
+
+// ---------- Economic impact samples ----------
+export const spendShare = [
+  { category: "Lodging", share: 34 },
+  { category: "Food and beverage", share: 26 },
+  { category: "Retail", share: 15 },
+  { category: "Recreation and attractions", share: 14 },
+  { category: "Local transportation", share: 11 },
+];

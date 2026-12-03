@@ -39,9 +39,9 @@ export default function SegmentDotPlot() {
               <text x={x(0)} y={cy - 16} fill="var(--ink)" style={{ font: `${isTop ? 600 : 400} 14px var(--font-text)` }}>
                 {s.label}
               </text>
-              <line x1={x(0)} x2={x(s.nights)} y1={cy} y2={cy} stroke="var(--line-strong)" strokeWidth={1} />
-              <circle cx={x(s.nights)} cy={cy} r={isTop ? 8 : 6} fill="var(--cobalt)" />
-              <text x={x(s.nights) + 14} y={cy} dy="0.32em" fill="var(--ink)" style={{ font: `${isTop ? 600 : 500} 13px var(--font-mono)` }}>
+              <line x1={x(0)} x2={x(s.nights)} y1={cy} y2={cy} stroke="var(--line-strong)" strokeWidth={1} className="a-grow-x" style={{ ["--i" as string]: i } as React.CSSProperties} />
+              <circle cx={x(s.nights)} cy={cy} r={isTop ? 8 : 6} fill="var(--cobalt)" className="a-pop" style={{ ["--i" as string]: i + 4 } as React.CSSProperties} />
+              <text className="a-text" x={x(s.nights) + 14} y={cy} dy="0.32em" fill="var(--ink)" style={{ ["--i" as string]: i + 4, font: `${isTop ? 600 : 500} 13px var(--font-mono)` } as React.CSSProperties}>
                 {s.nights.toFixed(1)}
               </text>
             </g>

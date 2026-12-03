@@ -67,7 +67,7 @@ export default function OneMoreNight() {
                 <span style={{ fontFamily: "var(--font-mono)", fontSize: 14 }}>{usd.format(b.value)}</span>
               </div>
               <div style={{ height: 10, background: "var(--paper)", borderRadius: 2, marginTop: 8 }}>
-                <div style={{ width: `${x(b.value)}%`, height: "100%", background: b.color, borderRadius: 2 }} />
+                <div className="bar-fill" style={{ width: `${x(b.value)}%`, height: "100%", background: b.color, borderRadius: 2 }} />
               </div>
             </div>
           ))}

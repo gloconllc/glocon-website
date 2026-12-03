@@ -52,6 +52,8 @@ export default function OccupancyHeatmap() {
               width={x.bandwidth()}
               height={y.bandwidth()}
               rx={2}
+              className="a-fade"
+              style={{ ["--i" as string]: c.month + c.day } as React.CSSProperties}
               fill={color(c.value)}
               stroke={isPeak || hover === c ? "var(--ink)" : "none"}
               strokeWidth={2}
