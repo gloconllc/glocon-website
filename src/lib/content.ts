@@ -314,3 +314,52 @@ export const fields = [
     ],
   },
 ];
+
+// Deliverable types the founders have produced, described by capability only.
+export const deliverables = [
+  {
+    title: "AI readiness assessments",
+    what: "Staff surveys, department interviews, an evidence-labeled readiness score, and a transformation roadmap leadership can act on.",
+    skills: ["Survey and interview design", "Readiness scoring frameworks", "Executive report writing"],
+  },
+  {
+    title: "AI opportunity prioritization models",
+    what: "Every use case scored for value and effort, placed on a quick-win matrix, costed, and sequenced into delivery waves.",
+    skills: ["Value and effort scoring", "Formula-driven workbook design", "ROI and cost modeling"],
+  },
+  {
+    title: "Organization-wide AI rollouts",
+    what: "A managed AI workspace with connectors, permissions, branded skills and templates, written guardrails, and weekly hands-on training.",
+    skills: ["AI platform administration", "Governance and guardrail design", "Training program design"],
+  },
+  {
+    title: "Data dictionaries and metric definitions",
+    what: "One shared definition for every metric, so every dashboard, deck, and report measures the same way.",
+    skills: ["Data governance", "Metric design", "Technical documentation"],
+  },
+  {
+    title: "Connected data platforms and automation",
+    what: "Many sources joined into one model, with automated monthly board decks, approval workflows, and weekly executive overviews.",
+    skills: ["Data integration and connectors", "Workflow automation", "Pipeline quality checks"],
+  },
+  {
+    title: "Competitive analyses and SWOT studies",
+    what: "Benchmarks against peer markets and competitors, ending in a clear executive conclusion and positioning.",
+    skills: ["Market research", "Competitive benchmarking", "Strategic synthesis"],
+  },
+  {
+    title: "Executive highlight reels and interactive presentations",
+    what: "Scroll-story reels, interactive slide showcases, and live launch slides that turn a year of work into one clear story.",
+    skills: ["Data storytelling", "Presentation design", "Interactive web builds"],
+  },
+  {
+    title: "Animated insight reports",
+    what: "News-style motion recaps generated from live data, ready for email, social, and board meetings.",
+    skills: ["Motion design from data", "Editorial writing", "Automated publishing"],
+  },
+  {
+    title: "Industry primers and partner briefings",
+    what: "Plain-language explainers that show a partner or new team how a market works and what the data says about it.",
+    skills: ["Subject research", "Instructional design", "Visual explanation"],
+  },
+];
