@@ -34,6 +34,7 @@ export default function WhoWeHelp() {
                   <ul style={{ margin: 0, padding: 0, listStyle: "none" }}>
                     {f.opportunities.map((o) => <li key={o} style={{ padding: "12px 0", borderTop: "1px solid var(--line)" }}>{o}</li>)}
                   </ul>
+                  {f.slug === "destination-hospitality" && <p style={{ marginTop: 16 }}><a href="/destinations" className="text-link">See our work for destinations, districts, and venues</a></p>}
                 </div>
               </article>
             ))}

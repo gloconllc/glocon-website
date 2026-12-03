@@ -4,6 +4,7 @@ import { contacts } from "@/lib/content";
 const links = [
   { href: "/services", label: "Services" },
   { href: "/who-we-help", label: "Who we help" },
+  { href: "/destinations", label: "Destinations and venues" },
   { href: "/d3-visualization", label: "Data lab" },
   { href: "/experience", label: "Leadership" },
   { href: "/insights", label: "Insights" },
