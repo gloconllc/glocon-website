@@ -21,6 +21,7 @@ const jetbrains = localFont({ src: [{ path: "./fonts/jetbrains-mono-latin-500-no
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://gloconsolutions.com"),
+  verification: { other: { "msvalidate.01": "288139F951825B50B10DE37CD47353D5" } },
   title: {
     default: "GloCon Solutions | Business intelligence, AI, and cybersecurity",
     template: "%s | GloCon Solutions",
