@@ -33,7 +33,7 @@ export default function EventImpact() {
       <form style={{ display: "grid", gap: 20 }} onSubmit={(e) => e.preventDefault()}>
         {fields.map((f) => (
           <div key={f.key} className="field">
-            <label htmlFor={`${id}-${f.key}`} style={{ display: "flex", justifyContent: "space-between", gap: 16 }}>
+            <label htmlFor={`${id}-${f.key}`} style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", columnGap: 16, rowGap: 4 }}>
               <span>{f.label}</span><span style={{ fontFamily: "var(--font-mono)" }}>{f.fmt(v[f.key])}</span>
             </label>
             <input id={`${id}-${f.key}`} type="range" min={f.min} max={f.max} step={f.step} value={v[f.key]} onChange={(e) => setV({ ...v, [f.key]: Number(e.target.value) })}
@@ -42,10 +42,10 @@ export default function EventImpact() {
         ))}
         <p className="t-small">Illustrative defaults. A real study uses sourced spending surveys and a regional input-output model.</p>
       </form>
-      <div className="card" aria-live="polite" style={{ display: "grid", gap: 20 }}>
+      <div className="card kpi-card" aria-live="polite" style={{ display: "grid", gap: 20 }}>
         <div>
           <p className="t-label">Total economic output</p>
-          <p className="t-display" style={{ marginTop: 6 }}>{usd.format(total)}</p>
+          <p className="kpi-big" style={{ marginTop: 6 }}>{usd.format(total)}</p>
           <p className="t-small" style={{ marginTop: 6 }}>{num.format(visitors)} visitors from outside the area, {num.format(days)} visitor days</p>
         </div>
         <div>
@@ -55,7 +55,7 @@ export default function EventImpact() {
           </div>
           <div style={{ display: "grid", gap: 8, marginTop: 12 }}>
             {[{ l: "Direct visitor spend", n: direct, c: "var(--cobalt)" }, { l: "Indirect and induced (ripple)", n: ripple, c: "var(--signal)" }].map((r) => (
-              <div key={r.l} style={{ display: "flex", justifyContent: "space-between", gap: 12, fontSize: 15 }}>
+              <div key={r.l} style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", columnGap: 12, rowGap: 4, fontSize: 15 }}>
                 <span><span style={{ display: "inline-block", width: 10, height: 10, borderRadius: 2, background: r.c, marginRight: 8 }} />{r.l}</span>
                 <span style={{ fontFamily: "var(--font-mono)", fontSize: 14 }}>{usd.format(r.n)}</span>
               </div>

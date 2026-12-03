@@ -31,7 +31,7 @@ export default function OneMoreNight() {
       <form className="grid" style={{ display: "grid", gap: 24 }} onSubmit={(e) => e.preventDefault()} aria-describedby={`${id}-note`}>
         {fields.map((f) => (
           <div key={f.key} className="field">
-            <label htmlFor={`${id}-${f.key}`} style={{ display: "flex", justifyContent: "space-between", gap: 16 }}>
+            <label htmlFor={`${id}-${f.key}`} style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", columnGap: 16, rowGap: 4 }}>
               <span>{f.label}</span>
               <span style={{ fontFamily: "var(--font-mono)", fontWeight: 500 }}>{show(f, v[f.key])}</span>
             </label>
@@ -52,9 +52,9 @@ export default function OneMoreNight() {
         </p>
       </form>
 
-      <div className="card" aria-live="polite">
+      <div className="card kpi-card" aria-live="polite">
         <p className="t-label">Added visitor spend per year</p>
-        <p className="t-display" style={{ marginTop: 8 }}>{usd.format(total)}</p>
+        <p className="kpi-big" style={{ marginTop: 8 }}>{usd.format(total)}</p>
         <p className="t-small" style={{ marginTop: 8 }}>{num.format(nights)} additional room nights</p>
         <div style={{ display: "grid", gap: 16, marginTop: 32 }}>
           {[
@@ -62,7 +62,7 @@ export default function OneMoreNight() {
             { label: "Dining, retail, and attractions", value: other, color: "var(--ember)" },
           ].map((b) => (
             <div key={b.label}>
-              <div style={{ display: "flex", justifyContent: "space-between", gap: 16 }}>
+              <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", columnGap: 16, rowGap: 4 }}>
                 <span style={{ fontSize: 15 }}>{b.label}</span>
                 <span style={{ fontFamily: "var(--font-mono)", fontSize: 14 }}>{usd.format(b.value)}</span>
               </div>

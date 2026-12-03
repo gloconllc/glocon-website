@@ -97,10 +97,10 @@ export default function DataLab() {
 
           <div className="lab-section">
             <SectionTitle id="savings" title="Cost savings" lead="Automation returns hours to your team, and a clear vendor review stops paying for overlap. Move the slider to price the time saved." />
-            <Plate title="How many hours does automation give back?" note="Sample data, staff hours saved per month by workflow. Set your own loaded hourly cost.">
+            <Plate title="How many hours does automation give back?" note="Sample data. Move the hourly cost to see what the time saved is worth, or switch to hours.">
               <ExportBar name="glocon-automation-hours-sample" rows={automationHours.map((d) => ({ workflow: d.workflow, hours_saved_per_month: d.hours }))}><AutomationSavings /></ExportBar>
             </Plate>
-            <Plate title="What does vendor consolidation save?" note="Sample data, annual spend by category before and after a vendor review.">
+            <Plate title="What does vendor consolidation save?" note="Sample data. Set the reduction and choose which categories to consolidate.">
               <ExportBar name="glocon-vendor-consolidation-sample" rows={vendorSpend.map((d) => ({ category: d.category, before_usd: d.before, after_usd: d.after, savings_usd: d.before - d.after }))}><VendorConsolidation /></ExportBar>
             </Plate>
           </div>
@@ -110,14 +110,12 @@ export default function DataLab() {
             <Plate id="event-impact" title="What is an event worth to the local economy?" note="Move the sliders to estimate direct spend, ripple effects, local taxes, and jobs supported.">
               <EventImpact />
             </Plate>
-            <div className="grid-2" style={{ alignItems: "start" }}>
-              <Plate title="Where does each visitor dollar go?" note="Sample data, share of visitor spending by category.">
-                <ExportBar name="glocon-visitor-spend-share-sample" rows={spendShare.map((d) => ({ category: d.category, share_pct: d.share }))}><SpendShare /></ExportBar>
-              </Plate>
-              <Plate id="one-more-night" title="What is one more night worth?" note="Move the sliders to estimate the direct visitor spend when guests stay one more night.">
-                <OneMoreNight />
-              </Plate>
-            </div>
+            <Plate id="one-more-night" title="What is one more night worth?" note="Move the sliders to estimate the direct visitor spend when guests stay one more night.">
+              <OneMoreNight />
+            </Plate>
+            <Plate title="Where does each visitor dollar go?" note="Sample data, share of visitor spending by category.">
+              <ExportBar name="glocon-visitor-spend-share-sample" rows={spendShare.map((d) => ({ category: d.category, share_pct: d.share }))}><SpendShare /></ExportBar>
+            </Plate>
           </div>
         </div>
       </section>

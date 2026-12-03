@@ -285,3 +285,15 @@ h1, h2, h3 { margin: 0; font-family: var(--font-display); font-weight: 600; text
 .reveal .mini-viz > circle:nth-child(10n+8) { transition-delay: 315ms; }
 .reveal .mini-viz > circle:nth-child(10n+9) { transition-delay: 360ms; }
 .reveal .mini-viz > circle:nth-child(10n+10) { transition-delay: 405ms; }
+
+/* Big calculator numbers scale to their card, never spill */
+.kpi-card { container-type: inline-size; min-width: 0; }
+.kpi-big { font-family: var(--font-display); font-weight: 600; font-size: clamp(26px, 12cqi, 56px); line-height: 1.05; letter-spacing: -0.02em; overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }
+.kpi-row .t-title { overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }
+/* Value transitions for live charts */
+.v-bar { transform-box: fill-box; transform-origin: left center; transition: transform .6s cubic-bezier(.4,0,.2,1); }
+.v-move { transition: transform .6s cubic-bezier(.4,0,.2,1); }
+@media (prefers-reduced-motion: reduce) { .v-bar, .v-move { transition: none; } }
+/* Grids and media never force sideways scrolling */
+.grid-2 > *, .grid-3 > *, .grid-4 > *, .split > *, .hero-grid > * { min-width: 0; }
+img, svg, video, canvas { max-width: 100%; }
