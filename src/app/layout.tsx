@@ -40,7 +40,7 @@ export const metadata: Metadata = {
 const SITE = "https://gloconsolutions.com";
 const expertise = [
   "Business intelligence", "Data architecture", "Data governance", "Data dictionaries", "Data quality",
-  "Artificial intelligence strategy", "AI readiness assessment", "AI enablement and training", "Workflow automation", "Custom AI assistants and chatbots", "AI search visibility", "ChatGPT, Claude, and Copilot implementation",
+  "Artificial intelligence strategy", "AI readiness assessment", "AI enablement and training", "Workflow automation", "Custom AI assistants and chatbots", "AI search visibility", "ChatGPT, Claude, and Copilot implementation", "ChatGPT advertising and AI campaign measurement",
   "Cybersecurity strategy", "Cybersecurity governance", "Third-party risk management", "IT strategy", "Vendor selection",
   "Tourism and destination analytics", "Economic impact analysis",
 ];

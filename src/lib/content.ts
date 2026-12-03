@@ -370,6 +370,11 @@ export const deliverables = [
     skills: ["Technical SEO", "Structured data", "Content strategy"],
   },
   {
+    title: "ChatGPT ads and AI campaign measurement",
+    what: "Campaigns in ChatGPT and other AI channels with AI-drafted, human-approved creative, conversion tracking, and return-on-spend reporting.",
+    skills: ["Campaign setup", "Conversion tracking", "ROI reporting"],
+  },
+  {
     title: "Modern websites and data products",
     what: "Fast, accessible websites with animated charts, calculators, and dashboards your team can update.",
     skills: ["Web development", "Data visualization", "Accessibility"],
@@ -408,6 +413,7 @@ export const pathway = [
       { name: "Workflow automation and agents", what: "Recurring reports, digests, approvals, and triage that run on their own, with a person approving what matters." },
       { name: "Custom AI assistants and bots", what: "Assistants that answer from your own documents and data, for staff or customers, on your website, in Teams, or inside ChatGPT, Claude, and Copilot." },
       { name: "ChatGPT, Claude, and Copilot setup", what: "Business accounts configured and connected to your tools, with company knowledge, templates, permissions, and training so every team uses them well." },
+      { name: "ChatGPT ads and AI-assisted campaigns", what: "Ads set up in ChatGPT and other AI channels, creative drafted with AI and approved by your team, and conversion tracking with a dashboard that shows what each dollar returned." },
       { name: "AI search visibility", what: "Make your organization easy for ChatGPT, Gemini, Claude, Perplexity, and Google to find and cite: crawler access, structured data, answer-first content, and search console setup." },
     ],
     skills: ["Readiness frameworks", "ROI modeling", "Prompt and agent design", "Change management", "Search and AI visibility"],

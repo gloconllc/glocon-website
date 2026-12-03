@@ -41,7 +41,7 @@ const faqs = [
   },
   {
     q: "Can GloCon build an AI assistant or make our website easier for AI to find?",
-    a: "Yes. We build AI assistants that answer from your own documents and data, set up ChatGPT, Claude, and Copilot for business use, and improve how search engines and AI assistants find and cite your website.",
+    a: "Yes. We build AI assistants that answer from your own documents and data, set up ChatGPT, Claude, and Copilot for business use, run and measure ads inside ChatGPT, and improve how search engines and AI assistants find and cite your website.",
   },
   {
     q: "Do you offer cybersecurity assessments?",
