@@ -4,85 +4,82 @@ import { useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 
-const navLinks = [
-  { href: "/", label: "Home" },
-  { href: "/about", label: "About Us" },
-  { href: "/who-we-help", label: "Who We Help" },
+export const navLinks = [
   { href: "/services", label: "Services" },
-  { href: "/experience", label: "Experience" },
-  { href: "/contact", label: "Contact Us" },
+  { href: "/who-we-help", label: "Who we help" },
+  { href: "/d3-visualization", label: "Data lab" },
+  { href: "/experience", label: "Leadership" },
+  { href: "/insights", label: "Insights" },
+  { href: "/about", label: "About" },
 ];
 
 export default function Navbar() {
-  const [isOpen, setIsOpen] = useState(false);
+  const [open, setOpen] = useState(false);
   const pathname = usePathname();
 
   return (
-    <header className="bg-[#0a1f44] text-white sticky top-0 z-50 shadow-lg">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between h-16">
-          <Link href="/" className="flex items-center gap-2">
-            <span className="text-xl font-bold text-white tracking-tight">
-              GloCon<span className="text-[#f59e0b]"> Solutions</span>
-            </span>
-          </Link>
+    <header className="dark" style={{ position: "sticky", top: 0, zIndex: 50, borderBottom: "1px solid var(--graphite)" }}>
+      <div className="wrap" style={{ display: "flex", alignItems: "center", justifyContent: "space-between", minHeight: 72, gap: 24 }}>
+        <Link href="/" onClick={() => setOpen(false)} style={{ color: "var(--paper)", textDecoration: "none", fontFamily: "var(--font-display)", fontWeight: 600, fontSize: 22, letterSpacing: "-0.01em" }}>
+          GloCon Solutions
+        </Link>
 
-          {/* Desktop nav */}
-          <nav className="hidden md:flex items-center gap-1">
-            {navLinks.map((link) => (
+        <nav aria-label="Main" className="hidden md:flex" style={{ alignItems: "center", gap: 28 }}>
+          {navLinks.map((l) => {
+            const active = pathname === l.href;
+            return (
               <Link
-                key={link.href}
-                href={link.href}
-                className={`px-3 py-2 rounded text-sm font-medium transition-colors ${
-                  pathname === link.href
-                    ? "text-[#f59e0b]"
-                    : "text-gray-300 hover:text-white"
-                }`}
+                key={l.href}
+                href={l.href}
+                aria-current={active ? "page" : undefined}
+                style={{
+                  color: active ? "var(--paper)" : "var(--mist)",
+                  textDecoration: "none",
+                  fontSize: 15,
+                  paddingBottom: 4,
+                  borderBottom: active ? "2px solid var(--signal)" : "2px solid transparent",
+                }}
               >
-                {link.label}
+                {l.label}
               </Link>
-            ))}
-            <Link
-              href="/contact"
-              className="ml-4 bg-[#f59e0b] text-[#0a1f44] px-4 py-2 rounded font-semibold text-sm hover:bg-amber-400 transition-colors"
-            >
-              Get Started
-            </Link>
-          </nav>
+            );
+          })}
+          <Link href="/contact" className="btn btn-primary" style={{ minHeight: 40, padding: "8px 20px", fontSize: 15 }}>
+            Start a conversation
+          </Link>
+        </nav>
 
-          {/* Mobile hamburger */}
-          <button
-            className="md:hidden p-2 rounded text-gray-300 hover:text-white"
-            onClick={() => setIsOpen(!isOpen)}
-            aria-label="Toggle menu"
-          >
-            <div className="w-6 h-0.5 bg-current mb-1.5 transition-all" />
-            <div className="w-6 h-0.5 bg-current mb-1.5 transition-all" />
-            <div className="w-6 h-0.5 bg-current transition-all" />
-          </button>
-        </div>
+        <button
+          type="button"
+          className="md:hidden"
+          aria-expanded={open}
+          aria-controls="mobile-nav"
+          onClick={() => setOpen(!open)}
+          style={{ background: "transparent", color: "var(--paper)", border: "1px solid var(--line-strong)", borderRadius: "var(--radius-pill)", padding: "8px 16px", font: "600 15px var(--font-text)", minHeight: 44 }}
+        >
+          {open ? "Close" : "Menu"}
+        </button>
       </div>
 
-      {/* Mobile menu */}
-      {isOpen && (
-        <div className="md:hidden bg-[#0d2a5c] border-t border-blue-800">
-          <nav className="flex flex-col px-4 py-3 gap-1">
-            {navLinks.map((link) => (
+      {open && (
+        <nav id="mobile-nav" aria-label="Mobile" className="md:hidden" style={{ borderTop: "1px solid var(--graphite)" }}>
+          <div className="wrap" style={{ display: "grid", gap: 4, padding: "16px 16px 24px" }}>
+            {navLinks.map((l) => (
               <Link
-                key={link.href}
-                href={link.href}
-                onClick={() => setIsOpen(false)}
-                className={`px-3 py-2 rounded text-sm font-medium transition-colors ${
-                  pathname === link.href
-                    ? "text-[#f59e0b]"
-                    : "text-gray-300 hover:text-white"
-                }`}
+                key={l.href}
+                href={l.href}
+                onClick={() => setOpen(false)}
+                aria-current={pathname === l.href ? "page" : undefined}
+                style={{ color: pathname === l.href ? "var(--signal)" : "var(--paper)", textDecoration: "none", padding: "12px 0", fontSize: 18 }}
               >
-                {link.label}
+                {l.label}
               </Link>
             ))}
-          </nav>
-        </div>
+            <Link href="/contact" onClick={() => setOpen(false)} className="btn btn-primary" style={{ marginTop: 12 }}>
+              Start a conversation
+            </Link>
+          </div>
+        </nav>
       )}
     </header>
   );

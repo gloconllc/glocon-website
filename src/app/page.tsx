@@ -1,241 +1,237 @@
 import Link from "next/link";
+import DemandLines from "@/components/charts/DemandLines";
+import SegmentDotPlot from "@/components/charts/SegmentDotPlot";
+import { Eyebrow, SectionHead, CtaBand } from "@/components/ui";
+import { capabilities, builds, results, resultsNote, steps } from "@/lib/content";
+import { insights } from "@/lib/insights";
 
-const services = [
+const sizes = [
   {
-    icon: "🖥️",
-    title: "IT Management & Support",
-    description:
-      "Reliable, secure infrastructure that keeps your organization running. From network management to help desk support.",
+    label: "Focused fix",
+    title: "One report, one dashboard, one automation",
+    body: "Bring us the single problem that is slowing your team down. We scope it in one conversation and solve that first.",
   },
   {
-    icon: "📊",
-    title: "Data Analytics",
-    description:
-      "Convert your data into actionable insights that drive informed decisions and accelerate organizational growth.",
+    label: "Defined project",
+    title: "A build with a written scope",
+    body: "A dashboard suite, a data pipeline, an AI pilot, or a security assessment, with milestones and a clear finish line.",
   },
   {
-    icon: "🤖",
-    title: "AI Technology & Bots",
-    description:
-      "Intelligent automation through custom AI models, chatbots, and workflow-specific solutions tailored to your needs.",
-  },
-  {
-    icon: "🌐",
-    title: "Web Design & Development",
-    description:
-      "Modern digital experiences optimized for clarity, performance, and usability across all devices.",
-  },
-  {
-    icon: "🔒",
-    title: "Cybersecurity",
-    description:
-      "Comprehensive security strategies to protect your organization from evolving threats and ensure compliance.",
-  },
-  {
-    icon: "📦",
-    title: "Procurement & Vendor Management",
-    description:
-      "Identify and secure optimal hardware, software, and service solutions through expert vendor negotiation.",
+    label: "Ongoing partner",
+    title: "Your standing BI and technology team",
+    body: "Monthly analytics, reporting, and technology support for organizations that need the function without the headcount.",
   },
 ];
 
-const industries = [
-  "Government & Public Sector",
-  "Healthcare",
-  "Education",
-  "Nonprofit Organizations",
-  "Small Business & Startups",
-  "Hospitality & Tourism",
-  "Faith-Based Organizations",
-  "Agriculture",
-];
-
-const stats = [
-  { value: "30+", label: "Years Combined Experience" },
-  { value: "5+", label: "Certifications" },
-  { value: "10+", label: "Industries Served" },
-  { value: "100%", label: "Minority-Owned" },
+const faqs = [
+  {
+    q: "Do you take small projects?",
+    a: "Yes. Many engagements start with one report, one dashboard fix, or one automation. We scope the smallest step that answers your question, then grow only when it earns its place.",
+  },
+  {
+    q: "What does an engagement cost?",
+    a: "It depends on scope. After a first conversation we quote a fixed scope or an hourly estimate, and we tell you plainly what can be done within your budget.",
+  },
+  {
+    q: "Which platforms do you work with?",
+    a: "Microsoft 365, Azure, AWS, Microsoft Fabric, Snowflake, Power Automate, and modern web and analytics stacks. We work with what you already own before recommending anything new.",
+  },
+  {
+    q: "Will you name our organization in your marketing?",
+    a: "Only with your written approval. We describe our work by capability unless you tell us otherwise.",
+  },
+  {
+    q: "How do we get started?",
+    a: "Call or email either founder, or send a note through the contact page. Tell us the decision your data needs to support, and we will take it from there.",
+  },
 ];
 
 export default function Home() {
+  const faqJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+  };
+
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd).replace(/</g, "\\u003c") }} />
+
       {/* Hero */}
-      <section className="bg-gradient-to-br from-[#0a1f44] via-[#0d2a5c] to-[#1a3a6b] text-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 md:py-32">
-          <div className="max-w-3xl">
-            <div className="inline-flex items-center gap-2 bg-amber-500/20 text-amber-400 text-sm font-medium px-3 py-1 rounded-full mb-6">
-              <span className="w-2 h-2 bg-amber-400 rounded-full" />
-              Certified Minority-Owned Business &bull; Federal Contract Ready
-            </div>
-            <h1 className="text-4xl md:text-6xl font-bold leading-tight mb-6">
-              Technology That{" "}
-              <span className="text-amber-400">Connects, Empowers</span> &amp;
-              Protects
-            </h1>
-            <p className="text-lg md:text-xl text-gray-300 leading-relaxed mb-8">
-              GloCon Solutions delivers expertise in technology, data analytics,
-              artificial intelligence, and cybersecurity — ensuring operational
-              excellence for government, nonprofit, and private sector
-              organizations.
+      <section className="dark band" style={{ paddingTop: 88 }}>
+        <div className="wrap hero-grid">
+          <div style={{ display: "grid", gap: 24 }}>
+            <Eyebrow>Minority-owned business intelligence, AI, and cybersecurity consultancy</Eyebrow>
+            <h1 className="t-display-xl">Business intelligence that tells the story behind the data.</h1>
+            <p className="muted lead">
+              We connect data, AI, and governance so leadership teams can act on what their data shows, and we build security into that work from the start.
+              Big project or small, we start with the decision you need to make.
             </p>
-            <div className="flex flex-wrap gap-4">
-              <Link
-                href="/contact"
-                className="bg-amber-500 text-[#0a1f44] px-8 py-3 rounded-lg font-semibold hover:bg-amber-400 transition-colors text-lg"
-              >
-                Get Started Today
-              </Link>
-              <Link
-                href="/services"
-                className="border border-white/40 text-white px-8 py-3 rounded-lg font-semibold hover:bg-white/10 transition-colors text-lg"
-              >
-                Our Services
-              </Link>
+            <div style={{ display: "flex", flexWrap: "wrap", gap: 16, marginTop: 8 }}>
+              <Link href="/contact" className="btn btn-primary">Start a conversation</Link>
+              <Link href="/services" className="btn btn-secondary">Explore services</Link>
             </div>
+          </div>
+          <div className="card" style={{ display: "grid", gap: 12 }}>
+            <p className="t-title">How does leisure demand compare with group demand?</p>
+            <p className="t-small">Sample data, 24 months. Hover to compare.</p>
+            <DemandLines variant="dark" compact />
           </div>
         </div>
       </section>
 
-      {/* Stats bar */}
-      <section className="bg-amber-500">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
-            {stats.map((stat) => (
-              <div key={stat.label}>
-                <div className="text-3xl font-bold text-[#0a1f44]">{stat.value}</div>
-                <div className="text-sm font-medium text-[#0a1f44]/80 mt-1">{stat.label}</div>
+      {/* Capabilities */}
+      <section className="band">
+        <div className="wrap">
+          <SectionHead
+            eyebrow="What we do"
+            title="Six practices, one connected system"
+            lead="Each engagement links pipelines, models, governance, and reporting, so the numbers your board sees are the numbers your teams trust."
+          />
+          <div className="grid-3">
+            {capabilities.map((c, i) => (
+              <Link key={c.slug} href={`/services#${c.slug}`} className="card cap-card" style={{ display: "grid", gap: 12, alignContent: "start", textDecoration: "none", color: "inherit" }}>
+                <span className="t-label">{String(i + 1).padStart(2, "0")}</span>
+                <h3 className="t-title">{c.title}</h3>
+                <p className="muted">{c.summary}</p>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Every size */}
+      <section className="band" style={{ background: "var(--surface)", borderTop: "1px solid var(--line)", borderBottom: "1px solid var(--line)" }}>
+        <div className="wrap">
+          <SectionHead
+            eyebrow="Big or small"
+            title="We start where you are"
+            lead="No job is too small to do well. Whether you need one number fixed or a full intelligence platform, you get the same founders and the same standard for evidence."
+          />
+          <div className="grid-3">
+            {sizes.map((s) => (
+              <div key={s.label} style={{ display: "grid", gap: 12, alignContent: "start", paddingTop: 24, borderTop: "2px solid var(--ink)" }}>
+                <span className="t-label">{s.label}</span>
+                <h3 className="t-heading">{s.title}</h3>
+                <p className="muted">{s.body}</p>
               </div>
             ))}
           </div>
         </div>
       </section>
 
-      {/* Services */}
-      <section className="py-20 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-14">
-            <h2 className="text-3xl md:text-4xl font-bold text-[#0a1f44]">
-              What We Do
-            </h2>
-            <p className="mt-4 text-gray-600 max-w-2xl mx-auto">
-              Comprehensive technology solutions designed to help organizations
-              of all sizes operate smarter, safer, and more efficiently.
-            </p>
-          </div>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {services.map((service) => (
-              <div
-                key={service.title}
-                className="border border-gray-200 rounded-xl p-6 hover:shadow-lg hover:border-amber-400 transition-all group"
-              >
-                <div className="text-4xl mb-4">{service.icon}</div>
-                <h3 className="text-lg font-bold text-[#0a1f44] mb-2 group-hover:text-amber-500 transition-colors">
-                  {service.title}
-                </h3>
-                <p className="text-gray-600 text-sm leading-relaxed">
-                  {service.description}
-                </p>
+      {/* What we build */}
+      <section className="band">
+        <div className="wrap">
+          <SectionHead eyebrow="How we build" title="Built for decisions, checked for accuracy" />
+          <div className="grid-2">
+            {builds.map((b) => (
+              <div key={b.title} className="card" style={{ display: "grid", gap: 12, alignContent: "start" }}>
+                <h3 className="t-title">{b.title}</h3>
+                <p className="muted">{b.body}</p>
               </div>
             ))}
           </div>
-          <div className="text-center mt-10">
-            <Link
-              href="/services"
-              className="inline-block bg-[#0a1f44] text-white px-8 py-3 rounded-lg font-semibold hover:bg-[#0d2a5c] transition-colors"
-            >
-              View All Services
-            </Link>
-          </div>
         </div>
       </section>
 
-      {/* Who We Help */}
-      <section className="py-20 bg-gray-50">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-            <div>
-              <h2 className="text-3xl md:text-4xl font-bold text-[#0a1f44] mb-4">
-                Serving Diverse Sectors
-              </h2>
-              <p className="text-gray-600 leading-relaxed mb-6">
-                Whatever your industry, GloCon Solutions customizes technology
-                solutions to help your organization succeed. From small
-                businesses to federal agencies, we bring the same dedication to
-                excellence.
-              </p>
-              <Link
-                href="/who-we-help"
-                className="inline-block border-2 border-[#0a1f44] text-[#0a1f44] px-6 py-3 rounded-lg font-semibold hover:bg-[#0a1f44] hover:text-white transition-colors"
-              >
-                See Who We Serve
-              </Link>
-            </div>
-            <div className="grid grid-cols-2 gap-3">
-              {industries.map((industry) => (
-                <div
-                  key={industry}
-                  className="bg-white border border-gray-200 rounded-lg px-4 py-3 text-sm font-medium text-[#0a1f44] flex items-center gap-2"
-                >
-                  <span className="w-2 h-2 bg-amber-400 rounded-full flex-shrink-0" />
-                  {industry}
-                </div>
-              ))}
-            </div>
+      {/* Results */}
+      <section className="dark band">
+        <div className="wrap">
+          <SectionHead eyebrow="Track record" title="What our founders have delivered" />
+          <div className="results-grid">
+            {results.map((r) => (
+              <div key={r.value} className="result">
+                <span className="t-display" style={{ color: r.key ? "var(--signal)" : "var(--paper)", whiteSpace: "nowrap" }}>{r.value}</span>
+                <p>{r.text}</p>
+                <span className="t-label">{r.sector}</span>
+              </div>
+            ))}
           </div>
+          <p className="t-small" style={{ marginTop: 24 }}>{resultsNote}</p>
         </div>
       </section>
 
-      {/* About teaser */}
-      <section className="py-20 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="bg-gradient-to-br from-[#0a1f44] to-[#1a3a6b] rounded-2xl p-10 md:p-14 text-white text-center">
-            <h2 className="text-3xl md:text-4xl font-bold mb-4">
-              Decades of Leadership Experience
-            </h2>
-            <p className="text-gray-300 max-w-2xl mx-auto text-lg leading-relaxed mb-8">
-              Our co-founders bring over 30 years of combined expertise in
-              executive analytics, cybersecurity, project management, data
-              architecture, and systems implementation — trusted by small
-              businesses through federal agencies.
+      {/* Data lab teaser */}
+      <section className="band">
+        <div className="wrap split">
+          <div style={{ display: "grid", gap: 16, alignContent: "center" }}>
+            <Eyebrow>Data lab</Eyebrow>
+            <h2 className="t-display">See how we turn data into a decision</h2>
+            <p className="muted">
+              Explore interactive charts and a one more night calculator built with the same standards we use for clients: one question per view, a clear
+              source, and nothing that breaks on a phone.
             </p>
-            <div className="flex flex-wrap justify-center gap-4">
-              <Link
-                href="/experience"
-                className="bg-amber-500 text-[#0a1f44] px-8 py-3 rounded-lg font-semibold hover:bg-amber-400 transition-colors"
-              >
-                Meet Our Team
-              </Link>
-              <Link
-                href="/about"
-                className="border border-white/40 text-white px-8 py-3 rounded-lg font-semibold hover:bg-white/10 transition-colors"
-              >
-                About GloCon
-              </Link>
-            </div>
+            <div><Link href="/d3-visualization" className="btn btn-secondary">Open the data lab</Link></div>
+          </div>
+          <div className="plate" style={{ display: "grid", gap: 8 }}>
+            <p className="t-title">Which visitor segments stay longest?</p>
+            <p className="t-small">Sample data, average nights per stay.</p>
+            <SegmentDotPlot />
           </div>
         </div>
       </section>
 
-      {/* CTA */}
-      <section className="py-16 bg-amber-500">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="text-3xl md:text-4xl font-bold text-[#0a1f44] mb-4">
-            Ready to Transform Your Organization?
-          </h2>
-          <p className="text-[#0a1f44]/80 text-lg mb-8">
-            Let&apos;s discuss how AI, data analytics, cybersecurity, and
-            marketing consulting solutions can take your organization to the next
-            level.
-          </p>
-          <Link
-            href="/contact"
-            className="bg-[#0a1f44] text-white px-10 py-4 rounded-lg font-bold text-lg hover:bg-[#0d2a5c] transition-colors"
-          >
-            Contact Us Today
-          </Link>
+      {/* Steps */}
+      <section className="band" style={{ background: "var(--surface)", borderTop: "1px solid var(--line)", borderBottom: "1px solid var(--line)" }}>
+        <div className="wrap">
+          <SectionHead eyebrow="How we work" title="Four steps from question to answer" />
+          <ol className="grid-4" style={{ listStyle: "none", margin: 0, padding: 0 }}>
+            {steps.map((s, i) => (
+              <li key={s.title} style={{ display: "grid", gap: 12, alignContent: "start" }}>
+                <span className="t-display" style={{ color: "var(--cobalt)" }}>{i + 1}</span>
+                <h3 className="t-title">{s.title}</h3>
+                <p className="muted">{s.body}</p>
+              </li>
+            ))}
+          </ol>
         </div>
       </section>
+
+      {/* Insights */}
+      <section className="band">
+        <div className="wrap">
+          <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "end", gap: 16, marginBottom: 48 }}>
+            <div style={{ display: "grid", gap: 16, maxWidth: 760 }}>
+              <Eyebrow>Insights</Eyebrow>
+              <h2 className="t-display">Practical guidance from the work</h2>
+            </div>
+            <Link href="/insights" className="btn btn-secondary">All insights</Link>
+          </div>
+          <div className="grid-3">
+            {insights.slice(0, 3).map((a) => (
+              <Link key={a.slug} href={`/insights/${a.slug}`} className="card cap-card" style={{ display: "grid", gap: 12, alignContent: "start", textDecoration: "none", color: "inherit" }}>
+                <span className="t-label">{a.label}</span>
+                <h3 className="t-title">{a.title}</h3>
+                <p className="muted">{a.description}</p>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* FAQ */}
+      <section className="band" style={{ paddingTop: 0 }}>
+        <div className="wrap split">
+          <div style={{ display: "grid", gap: 16, alignContent: "start" }}>
+            <Eyebrow>Questions</Eyebrow>
+            <h2 className="t-display">Common questions</h2>
+          </div>
+          <div>
+            {faqs.map((f) => (
+              <details key={f.q} className="faq">
+                <summary className="t-title">{f.q}</summary>
+                <p className="muted">{f.a}</p>
+              </details>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <CtaBand
+        title="Tell us the decision your data needs to support."
+        lead="We start every engagement with that question, then trace the data, the gaps, and the fastest path to an answer your leadership can defend."
+      />
     </>
   );
 }

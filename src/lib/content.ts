@@ -1,0 +1,225 @@
+// Site content. Founder facts were checked against the founders' LinkedIn profiles (December 2026).
+// Client and employer names are intentionally withheld.
+
+export const contacts = [
+  {
+    name: "John Picou",
+    role: "Co-founder, BI, data, and AI",
+    phone: "949-309-1826",
+    phoneHref: "tel:9493091826",
+    email: "John.Picou@gloconsolutions.com",
+  },
+  {
+    name: "Michael Stewart",
+    role: "Co-founder, cybersecurity and risk",
+    phone: "314-514-5133",
+    phoneHref: "tel:3145145133",
+    email: "Michael.stewart@gloconsolutions.com",
+  },
+];
+
+export const capabilities = [
+  {
+    slug: "business-intelligence",
+    title: "Business intelligence and analytics",
+    summary:
+      "Executive and civic dashboards, KPI frameworks, predictive analytics, and partner ROI reporting that leadership can act on.",
+    deliverables: [
+      "Executive dashboards built around one question per view",
+      "KPI frameworks and scorecards",
+      "Predictive analytics and forecasting",
+      "Partner and program ROI reporting",
+      "Board-ready reports, decks, and weekly briefings",
+    ],
+  },
+  {
+    slug: "data-architecture",
+    title: "Data architecture and governance",
+    summary:
+      "Pipelines, data quality remediation, and platform migration on Azure, AWS, Microsoft Fabric, and Snowflake, governed before deployment.",
+    deliverables: [
+      "Data pipeline design and automated ingestion",
+      "Quality gates that stop zero and missing values before they publish",
+      "Platform migration and consolidation",
+      "Data governance, access, and documentation",
+      "Secure credential handling for unattended jobs",
+    ],
+  },
+  {
+    slug: "ai-enablement",
+    title: "AI strategy and enablement",
+    summary:
+      "AI readiness assessments, AI content and reporting platforms, and clear policy for how AI is used, recorded, and consented to.",
+    deliverables: [
+      "AI readiness assessments and roadmaps",
+      "AI agents built on the dashboards and tools you already use",
+      "Conversational assistants and process automation",
+      "Deterministic automation where accuracy matters",
+      "AI policy, guardrails, and staff training",
+    ],
+  },
+  {
+    slug: "cybersecurity",
+    title: "Cybersecurity and risk",
+    summary:
+      "IT security leadership, governance, risk, and compliance programs, and third-party risk management.",
+    deliverables: [
+      "Security risk assessments and audits",
+      "Security policy development",
+      "Threat detection and incident response planning",
+      "Compliance programs and audit readiness",
+      "Third-party and vendor risk management",
+    ],
+  },
+  {
+    slug: "it-strategy",
+    title: "IT strategy and delivery",
+    summary:
+      "Technology unification, release management, vendor and procurement management, and Microsoft 365 environments.",
+    deliverables: [
+      "Microsoft 365 administration and adoption",
+      "Technology unification across locations",
+      "Release management and delivery",
+      "Vendor selection, procurement, and contract management",
+      "Websites and web applications",
+    ],
+  },
+  {
+    slug: "destination-intelligence",
+    title: "Destination and tourism intelligence",
+    summary:
+      "Feeder-market analysis, visitor and lodging insight, and economic impact reporting for destination organizations.",
+    deliverables: [
+      "Feeder-market and visitor segment analysis",
+      "Hotel performance and segment forecasting",
+      "Length-of-stay and economic impact modeling",
+      "Event impact and visitor spend reporting",
+      "Weekly intelligence packages for executives and boards",
+    ],
+  },
+];
+
+export const builds = [
+  {
+    title: "Dashboards that answer one question at a time",
+    body: "Every section opens with the question it answers. Summaries follow every filter, and the layout fits a phone with no sideways scrolling.",
+  },
+  {
+    title: "A quality gate before every publish",
+    body: "Pipelines check each refresh before it ships, so a zero or a missing value never reaches a board deck as if it were real.",
+  },
+  {
+    title: "Deterministic automation where accuracy matters",
+    body: "When the answer must be exact, we build rules and geometry engines, not generative guesses, and surface them through a conversational agent.",
+  },
+  {
+    title: "AI agents on the tools you already use",
+    body: "Agents that sit on your dashboards and Microsoft 365, governed by written policy, so teams get answers without new software to learn.",
+  },
+];
+
+export const steps = [
+  { title: "Define the decision", body: "We start with the question leadership needs answered and how success will be measured." },
+  { title: "Trace the data", body: "We map where the data lives, where it goes, and what limits its quality." },
+  { title: "Build, govern, and verify", body: "We build the pipeline, model, or tool, and check every number against its source." },
+  { title: "Tell the story", body: "We deliver the insight in the format your audience reads, with a clear next step." },
+];
+
+export const results = [
+  { value: "2,000+", text: "production databases (approximately 6 TB) managed for 24/7 clinical systems", sector: "Healthcare", key: false },
+  { value: "60,000+", text: "duplicate records removed to restore reporting integrity", sector: "Child welfare", key: false },
+  { value: "$107,000", text: "saved through a database platform migration", sector: "Child welfare", key: false },
+  { value: "40%", text: "under budget on a multi-location technology unification", sector: "Child welfare", key: false },
+  { value: "165,000", text: "monthly visitors served by an AI content platform", sector: "Destination marketing", key: true },
+  { value: "100+", text: "applications released through the software development life cycle", sector: "Telecommunications", key: false },
+];
+
+export const resultsNote =
+  "Results from the founders' careers, by industry, as listed on their public LinkedIn profiles (December 2026). Employer and client names are withheld.";
+
+export const people = [
+  {
+    name: "John Picou",
+    tags: ["Co-founder", "BI, data, and AI"],
+    short:
+      "John has spent more than 15 years connecting data, AI, and governance into decision-ready intelligence across healthcare, child welfare, agriculture, and destination marketing. He serves on the TTRA Board of Directors.",
+    full: [
+      "John leads GloCon's business intelligence, data architecture, and AI practice. He calls his approach an Enterprise Operating System: data pipelines, AI models, governance structures, and operational processes connected into one intelligence framework.",
+      "In healthcare, he managed more than 2,000 production databases supporting 24/7 emergency and surgical systems. In child welfare, he removed more than 60,000 duplicate records, reduced annual budget overages by 15 to 20 percent, and delivered a multi-location technology unification 40 percent under budget.",
+      "He leads data, AI, and technology strategy in destination marketing. Since June 2026, he has served on the Board of Directors of TTRA, the Travel and Tourism Research Association, representing the research, data, and technology practice.",
+    ],
+    creds: [
+      "Master of Global Management, Thunderbird School of Global Management",
+      "M.S., Global Technology and Development, Arizona State University",
+      "MBA and M.A., Information Technology Management, Webster University",
+      "B.S., Management Information Systems, Harris-Stowe State University",
+    ],
+  },
+  {
+    name: "Michael Stewart",
+    tags: ["Co-founder", "Cybersecurity and risk"],
+    short:
+      "Michael brings more than 20 years in information technology, including six years leading IT security at a national telecommunications provider. He is a Certified Third Party Risk Professional.",
+    full: [
+      "Michael leads GloCon's cybersecurity, IT governance, and risk practice. His career spans infrastructure, quality assurance, release management, data analytics, and security leadership.",
+      "From 2017 to 2023, he was senior manager of IT security at a national telecommunications and cable provider. He has also worked in pharmaceuticals, managed healthcare, medical devices, and financial services, and guided more than 100 applications to production as a release manager.",
+      "Since 2011, he has advised municipal and education clients independently, assessing technology needs, gathering requirements, and running projects from initiation through closure. He speaks Spanish.",
+    ],
+    creds: [
+      "M.S., Cybersecurity, Webster University",
+      "Graduate Certificate, Threat and Detection, Webster University",
+      "MBA, Information Technology Project Management, Lindenwood University",
+      "B.S., Management Information Systems, University of Missouri, Saint Louis",
+    ],
+  },
+];
+
+export const industries = [
+  "Tourism and destination marketing",
+  "Healthcare",
+  "Pharmaceuticals and medical devices",
+  "Nonprofit and child welfare",
+  "Agriculture",
+  "Telecommunications",
+  "Financial services",
+  "Retail",
+  "Municipal government",
+  "Education",
+];
+
+export const compliance = ["HIPAA", "PCI", "21 CFR 11", "ISO", "GxP", "Sarbanes-Oxley", "GDPR"];
+
+export const audiences = [
+  {
+    title: "Destination and hospitality organizations",
+    body: "Visitor, lodging, and economic impact intelligence that boards can read in minutes and act on the same week.",
+  },
+  {
+    title: "Public sector and municipalities",
+    body: "Transparent reporting, secure systems, and technology plans that hold up to public scrutiny.",
+  },
+  {
+    title: "Nonprofits",
+    body: "Clean data, affordable systems, and reporting that shows funders the outcomes behind the mission.",
+  },
+  {
+    title: "Healthcare and life sciences",
+    body: "Governed data and security programs built for regulated environments.",
+  },
+  {
+    title: "Managed service providers",
+    body: "A specialist partner for AI, automation, and analytics projects your clients ask for.",
+  },
+  {
+    title: "Growing businesses",
+    body: "The analytics, AI, and security a larger company has, sized for the team you have today.",
+  },
+];
+
+export const serviceAreas = [
+  "Custom programming and systems design",
+  "Computer facilities management",
+  "Administrative and management consulting",
+  "Data processing and hosting",
+  "IT training and professional development",
+];
