@@ -360,6 +360,21 @@ export const deliverables = [
     skills: ["Motion design from data", "Editorial writing", "Automated publishing"],
   },
   {
+    title: "Custom AI assistants and bots",
+    what: "Assistants that answer from approved documents and data, with guardrails, human handoff, and usage reporting.",
+    skills: ["Agent design", "Knowledge grounding", "Guardrails and testing"],
+  },
+  {
+    title: "AI search visibility programs",
+    what: "Crawler access, structured data, answer-first pages, and Google and Bing setup so AI assistants and search engines can find and cite you.",
+    skills: ["Technical SEO", "Structured data", "Content strategy"],
+  },
+  {
+    title: "Modern websites and data products",
+    what: "Fast, accessible websites with animated charts, calculators, and dashboards your team can update.",
+    skills: ["Web development", "Data visualization", "Accessibility"],
+  },
+  {
     title: "Industry primers and partner briefings",
     what: "Plain-language explainers that show a partner or new team how a market works and what the data says about it.",
     skills: ["Subject research", "Instructional design", "Visual explanation"],
@@ -391,8 +406,11 @@ export const pathway = [
       { name: "Organization-wide rollout", what: "A managed AI workspace with connectors, permissions, branded templates, and written guardrails." },
       { name: "Training and adoption", what: "Hands-on bootcamps, weekly sessions, office hours, and role-based guides so people use the tools well." },
       { name: "Workflow automation and agents", what: "Recurring reports, digests, approvals, and triage that run on their own, with a person approving what matters." },
+      { name: "Custom AI assistants and bots", what: "Assistants that answer from your own documents and data, for staff or customers, on your website, in Teams, or inside ChatGPT, Claude, and Copilot." },
+      { name: "ChatGPT, Claude, and Copilot setup", what: "Business accounts configured and connected to your tools, with company knowledge, templates, permissions, and training so every team uses them well." },
+      { name: "AI search visibility", what: "Make your organization easy for ChatGPT, Gemini, Claude, Perplexity, and Google to find and cite: crawler access, structured data, answer-first content, and search console setup." },
     ],
-    skills: ["Readiness frameworks", "ROI modeling", "Prompt and agent design", "Change management"],
+    skills: ["Readiness frameworks", "ROI modeling", "Prompt and agent design", "Change management", "Search and AI visibility"],
   },
   {
     slug: "cyber-strategy",

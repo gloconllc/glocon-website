@@ -40,6 +40,10 @@ const faqs = [
     a: "Yes. We start with an AI readiness assessment, score every opportunity for value and effort, then roll out tools with written guardrails, permissions, and hands-on training. We work across Claude, ChatGPT, Microsoft Copilot, Google Gemini, and Perplexity.",
   },
   {
+    q: "Can GloCon build an AI assistant or make our website easier for AI to find?",
+    a: "Yes. We build AI assistants that answer from your own documents and data, set up ChatGPT, Claude, and Copilot for business use, and improve how search engines and AI assistants find and cite your website.",
+  },
+  {
     q: "Do you offer cybersecurity assessments?",
     a: "Yes. We review controls such as multifactor sign-in, patching, backups, and access, map them to the frameworks your industry answers to, and build a plan leadership can follow and fund.",
   },
