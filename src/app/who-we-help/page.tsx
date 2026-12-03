@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
-import { PageHero, SectionHead, CtaBand } from "@/components/ui";
-import { audiences, industries } from "@/lib/content";
+import { PageHero, CtaBand } from "@/components/ui";
+import { fields } from "@/lib/content";
 
 export const metadata: Metadata = {
-  title: "Who we help: destinations, public sector, nonprofits, and businesses",
+  title: "Who we help: industries and opportunities",
   description:
-    "GloCon Solutions serves destination and hospitality organizations, municipalities, nonprofits, healthcare, managed service providers, and growing businesses.",
+    "How GloCon Solutions helps destinations and hospitality, healthcare, nonprofits, public sector, enterprise, agriculture, managed service providers, and small businesses.",
   alternates: { canonical: "/who-we-help" },
 };
 
@@ -14,30 +14,33 @@ export default function WhoWeHelp() {
     <>
       <PageHero
         eyebrow="Who we help"
-        title="Organizations that need answers they can defend"
-        lead="From a single nonprofit report to a citywide destination platform, we bring the same rigor to every client."
+        title="Every field our founders have worked in"
+        lead="Between them, John and Michael have delivered in more than 10 industries. Here is where that experience can help you next."
       />
       <section className="band">
         <div className="wrap">
-          <div className="grid-3">
-            {audiences.map((a) => (
-              <div key={a.title} className="card" style={{ display: "grid", gap: 12, alignContent: "start" }}>
-                <h2 className="t-title">{a.title}</h2>
-                <p className="muted">{a.body}</p>
-              </div>
+          <nav aria-label="Industries on this page" style={{ display: "flex", flexWrap: "wrap", gap: 8, marginBottom: 48 }}>
+            {fields.map((f) => <a key={f.slug} href={`#${f.slug}`} className="chip" style={{ textDecoration: "none", color: "var(--ink)" }}>{f.title}</a>)}
+          </nav>
+          <div>
+            {fields.map((f) => (
+              <article key={f.slug} id={f.slug} className="practice" style={{ scrollMarginTop: 96, alignItems: "start" }}>
+                <div style={{ display: "grid", gap: 12, maxWidth: 560 }}>
+                  <h2 className="t-heading">{f.title}</h2>
+                  <p className="muted">{f.lead}</p>
+                </div>
+                <div>
+                  <p className="t-label" style={{ marginBottom: 12 }}>Where we can help</p>
+                  <ul style={{ margin: 0, padding: 0, listStyle: "none" }}>
+                    {f.opportunities.map((o) => <li key={o} style={{ padding: "12px 0", borderTop: "1px solid var(--line)" }}>{o}</li>)}
+                  </ul>
+                </div>
+              </article>
             ))}
           </div>
         </div>
       </section>
-      <section className="band" style={{ paddingTop: 0 }}>
-        <div className="wrap">
-          <SectionHead eyebrow="Industries" title="Where our experience comes from" />
-          <div style={{ display: "flex", flexWrap: "wrap", gap: 8 }}>
-            {industries.map((x) => <span key={x} className="chip">{x}</span>)}
-          </div>
-        </div>
-      </section>
-      <CtaBand title="Your sector, your data, your decision." lead="Tell us what you need to know. We will show you how to get there." />
+      <CtaBand title="Do not see your field?" lead="If your question involves data, AI, or security, we can probably help. Ask us." />
     </>
   );
 }

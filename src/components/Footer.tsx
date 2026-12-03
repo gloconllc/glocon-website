@@ -8,6 +8,9 @@ const links = [
   { href: "/experience", label: "Leadership" },
   { href: "/insights", label: "Insights" },
   { href: "/about", label: "About" },
+  { href: "/capabilities", label: "Capability statement (PDF)" },
+  { href: "/ai-readiness", label: "AI readiness self-check" },
+  { href: "/privacy", label: "Privacy policy" },
   { href: "/contact", label: "Contact" },
 ];
 

@@ -70,6 +70,7 @@ export default function Home() {
           <div style={{ display: "flex", flexWrap: "wrap", gap: 16 }}>
             <Link href="/contact" className="btn btn-primary">Start a conversation</Link>
             <Link href="/d3-visualization" className="btn btn-secondary">See the data lab</Link>
+            <Link href="/capabilities" className="btn btn-secondary">Capability statement</Link>
           </div>
         </div>
         <HeroField />
@@ -141,7 +142,7 @@ export default function Home() {
               Explore interactive charts and a one more night calculator built with the same standards we use for clients: one question per view, a clear
               source, and nothing that breaks on a phone.
             </p>
-            <div><Link href="/d3-visualization" className="btn btn-secondary">Open the data lab</Link></div>
+            <div style={{ display: "flex", gap: 16, flexWrap: "wrap" }}><Link href="/d3-visualization" className="btn btn-secondary">Open the data lab</Link><Link href="/ai-readiness" className="btn btn-secondary">Take the AI readiness self-check</Link></div>
           </div>
           <div className="plate" style={{ display: "grid", gap: 8 }}>
             <p className="t-title">Which visitor segments stay longest?</p>

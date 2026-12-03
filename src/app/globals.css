@@ -207,3 +207,20 @@ h1, h2, h3 { margin: 0; font-family: var(--font-display); font-weight: 600; text
 .dark a.nav-link { color: var(--mist); }
 .dark a.nav-link:hover, .dark a.nav-link.active { color: var(--paper); }
 .dark a.wordmark { color: var(--paper); }
+@media print {
+  .site-header, footer, .to-top, .no-print { display: none !important; }
+  body { background: #fff; font-size: 11pt; line-height: 1.45; }
+  .band { padding: 0 !important; }
+  .card { border-color: #d6dae1; break-inside: avoid; }
+}
+@media print {
+  @page { size: letter; margin: 0.45in; }
+  .capability { font-size: 9.5pt; line-height: 1.35; }
+  .capability .wrap { gap: 14px !important; padding: 0 !important; }
+  .capability .t-display { font-size: 24pt; line-height: 1.1; }
+  .capability .t-title { font-size: 11pt; line-height: 1.3; margin-bottom: 4px !important; }
+  .capability .lead, .capability .t-small { font-size: 8.5pt; line-height: 1.3; }
+  .capability .grid-2 { grid-template-columns: 1fr 1fr !important; gap: 14px !important; }
+  .capability .card { padding: 10px !important; gap: 4px !important; }
+  .capability li { margin: 0; }
+}

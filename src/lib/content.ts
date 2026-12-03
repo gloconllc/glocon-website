@@ -223,3 +223,94 @@ export const serviceAreas = [
   "Data processing and hosting",
   "IT training and professional development",
 ];
+
+export const fields = [
+  {
+    slug: "destination-hospitality",
+    title: "Tourism, destinations, and hospitality",
+    lead: "Visitor, lodging, and economic impact intelligence that boards read in minutes.",
+    opportunities: [
+      "Hotel performance, visitor, and spend data unified in one board-ready dashboard",
+      "Length-of-stay and economic impact models with every input traced to a source",
+      "Event impact reporting for convention, sports, and festival calendars",
+      "Weekly intelligence packages: newsletter, PDF, and live dashboard",
+    ],
+  },
+  {
+    slug: "healthcare",
+    title: "Healthcare and life sciences",
+    lead: "Governed data and security programs built for regulated environments.",
+    opportunities: [
+      "Database operations and reliability for 24/7 clinical systems",
+      "HIPAA, 21 CFR 11, and GxP-aware data governance",
+      "Third-party and vendor risk programs for regulated suppliers",
+      "Operational dashboards that clinical and finance leaders both trust",
+    ],
+  },
+  {
+    slug: "nonprofit",
+    title: "Nonprofits and child welfare",
+    lead: "Clean data and affordable systems that show funders the outcomes behind the mission.",
+    opportunities: [
+      "Duplicate-record cleanup and data quality remediation",
+      "Outcome reporting for boards, funders, and grant renewals",
+      "Technology unification across multiple locations, on budget",
+      "Practical AI policy and training for small teams",
+    ],
+  },
+  {
+    slug: "public-sector",
+    title: "Municipal government and education",
+    lead: "Transparent reporting and secure systems that hold up to public scrutiny.",
+    opportunities: [
+      "Civic dashboards and public-facing performance reporting",
+      "Technology needs assessments and requirements gathering",
+      "Project delivery from initiation through closure",
+      "Security assessments and policy for public agencies and schools",
+    ],
+  },
+  {
+    slug: "enterprise",
+    title: "Telecommunications, financial services, and retail",
+    lead: "Security leadership and release discipline for complex enterprises.",
+    opportunities: [
+      "IT security program leadership and governance, risk, and compliance",
+      "PCI, Sarbanes-Oxley, ISO, and GDPR-aware controls",
+      "Release management that moves applications to production safely",
+      "Partner and program ROI analytics",
+    ],
+  },
+  {
+    slug: "agriculture",
+    title: "Agriculture",
+    lead: "Field, supply, and market data turned into operating decisions.",
+    opportunities: [
+      "Operational and supply analytics in one view",
+      "Forecasting for seasonal demand and resources",
+      "Data pipelines from the systems you already use",
+      "Governed reporting for owners and partners",
+    ],
+  },
+  {
+    slug: "msp",
+    title: "Managed service providers",
+    lead: "A specialist partner for the AI, automation, and analytics projects your clients ask for.",
+    opportunities: [
+      "Deterministic automation surfaced through Copilot Studio and other agents",
+      "Proof-of-concept scopes with clear IP and resale terms",
+      "White-label analytics and dashboard builds",
+      "AI readiness assessments for your client base",
+    ],
+  },
+  {
+    slug: "small-business",
+    title: "Small and growing businesses",
+    lead: "The analytics, AI, and security a larger company has, sized for your team.",
+    opportunities: [
+      "One dashboard or one automation to start",
+      "Microsoft 365 setup, security, and adoption",
+      "Websites and web applications",
+      "A standing monthly BI and technology partner",
+    ],
+  },
+];
