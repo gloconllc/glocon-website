@@ -1,8 +1,10 @@
 import Link from "next/link";
-import DemandLines from "@/components/charts/DemandLines";
+import HeroField from "@/components/HeroField";
+import Counter from "@/components/Counter";
+import MiniViz from "@/components/MiniViz";
 import SegmentDotPlot from "@/components/charts/SegmentDotPlot";
 import { Eyebrow, SectionHead, CtaBand } from "@/components/ui";
-import { capabilities, builds, results, resultsNote, steps } from "@/lib/content";
+import { capabilities, results, resultsNote, steps } from "@/lib/content";
 import { insights } from "@/lib/insights";
 
 const sizes = [
@@ -58,43 +60,35 @@ export default function Home() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd).replace(/</g, "\\u003c") }} />
 
       {/* Hero */}
-      <section className="dark band" style={{ paddingTop: 88 }}>
-        <div className="wrap hero-grid">
-          <div style={{ display: "grid", gap: 24 }}>
-            <Eyebrow>Minority-owned business intelligence, AI, and cybersecurity consultancy</Eyebrow>
-            <h1 className="t-display-xl">Business intelligence that tells the story behind the data.</h1>
-            <p className="muted lead">
-              We connect data, AI, and governance so leadership teams can act on what their data shows, and we build security into that work from the start.
-              Big project or small, we start with the decision you need to make.
-            </p>
-            <div style={{ display: "flex", flexWrap: "wrap", gap: 16, marginTop: 8 }}>
-              <Link href="/contact" className="btn btn-primary">Start a conversation</Link>
-              <Link href="/services" className="btn btn-secondary">Explore services</Link>
-            </div>
-          </div>
-          <div className="card" style={{ display: "grid", gap: 12 }}>
-            <p className="t-title">How does leisure demand compare with group demand?</p>
-            <p className="t-small">Sample data, 24 months. Hover to compare.</p>
-            <DemandLines variant="dark" compact />
+      <section className="dark hero">
+        <div className="wrap hero-copy">
+          <Eyebrow>Business intelligence, AI, and cybersecurity consultants</Eyebrow>
+          <h1 className="t-display-xl">Data you can decide on.</h1>
+          <p className="muted lead" style={{ fontSize: "clamp(17px, 1.4vw, 21px)", lineHeight: 1.6 }}>
+            Two founders, one standard for evidence. We turn your data into decisions your leaders can defend, for projects of every size.
+          </p>
+          <div style={{ display: "flex", flexWrap: "wrap", gap: 16 }}>
+            <Link href="/contact" className="btn btn-primary">Start a conversation</Link>
+            <Link href="/d3-visualization" className="btn btn-secondary">See the data lab</Link>
           </div>
         </div>
+        <HeroField />
       </section>
 
-      {/* Capabilities */}
+      {/* Practices */}
       <section className="band">
         <div className="wrap">
-          <SectionHead
-            eyebrow="What we do"
-            title="Six practices, one connected system"
-            lead="Each engagement links pipelines, models, governance, and reporting, so the numbers your board sees are the numbers your teams trust."
-          />
-          <div className="grid-3">
-            {capabilities.map((c, i) => (
-              <Link key={c.slug} href={`/services#${c.slug}`} className="card cap-card" style={{ display: "grid", gap: 12, alignContent: "start", textDecoration: "none", color: "inherit" }}>
-                <span className="t-label">{String(i + 1).padStart(2, "0")}</span>
-                <h3 className="t-title">{c.title}</h3>
-                <p className="muted">{c.summary}</p>
-              </Link>
+          <SectionHead eyebrow="What we do" title="Six practices. One connected system." />
+          <div>
+            {capabilities.map((c) => (
+              <article key={c.slug} className="practice">
+                <div style={{ display: "grid", gap: 16, maxWidth: 560 }}>
+                  <h3 className="t-heading">{c.title}</h3>
+                  <p className="muted">{c.summary}</p>
+                  <p><Link href={`/services#${c.slug}`} className="text-link">Learn more</Link></p>
+                </div>
+                <div className="practice-viz"><MiniViz kind={c.slug} /></div>
+              </article>
             ))}
           </div>
         </div>
@@ -120,21 +114,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* What we build */}
-      <section className="band">
-        <div className="wrap">
-          <SectionHead eyebrow="How we build" title="Built for decisions, checked for accuracy" />
-          <div className="grid-2">
-            {builds.map((b) => (
-              <div key={b.title} className="card" style={{ display: "grid", gap: 12, alignContent: "start" }}>
-                <h3 className="t-title">{b.title}</h3>
-                <p className="muted">{b.body}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* Results */}
       <section className="dark band">
         <div className="wrap">
@@ -142,7 +121,7 @@ export default function Home() {
           <div className="results-grid">
             {results.map((r) => (
               <div key={r.value} className="result">
-                <span className="t-display" style={{ color: r.key ? "var(--signal)" : "var(--paper)", whiteSpace: "nowrap" }}>{r.value}</span>
+                <span className="t-display" style={{ color: r.key ? "var(--signal)" : "var(--paper)", whiteSpace: "nowrap" }}><Counter value={r.value} /></span>
                 <p>{r.text}</p>
                 <span className="t-label">{r.sector}</span>
               </div>
