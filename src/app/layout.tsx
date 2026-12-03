@@ -1,14 +1,23 @@
 import type { Metadata } from "next";
-import { Sora, Instrument_Sans, JetBrains_Mono } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import BackToTop from "@/components/BackToTop";
 import { Analytics } from "@vercel/analytics/next";
 
-const sora = Sora({ subsets: ["latin"], weight: ["600"], variable: "--font-sora" });
-const instrument = Instrument_Sans({ subsets: ["latin"], weight: ["400", "500", "600"], variable: "--font-instrument" });
-const jetbrains = JetBrains_Mono({ subsets: ["latin"], weight: ["500"], variable: "--font-jetbrains" });
+// Fonts are self-hosted (SIL Open Font License) so builds never depend on downloading from Google Fonts.
+const sora = localFont({ src: [{ path: "./fonts/sora-latin-600-normal.woff2", weight: "600", style: "normal" }], variable: "--font-sora", display: "swap" });
+const instrument = localFont({
+  src: [
+    { path: "./fonts/instrument-sans-latin-400-normal.woff2", weight: "400", style: "normal" },
+    { path: "./fonts/instrument-sans-latin-500-normal.woff2", weight: "500", style: "normal" },
+    { path: "./fonts/instrument-sans-latin-600-normal.woff2", weight: "600", style: "normal" },
+  ],
+  variable: "--font-instrument",
+  display: "swap",
+});
+const jetbrains = localFont({ src: [{ path: "./fonts/jetbrains-mono-latin-500-normal.woff2", weight: "500", style: "normal" }], variable: "--font-jetbrains", display: "swap" });
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://gloconsolutions.com"),
