@@ -29,7 +29,7 @@ const sizes = [
 const faqs = [
   {
     q: "What does GloCon Solutions do?",
-    a: "GloCon Solutions is a minority-owned consultancy in Laguna Beach, California. We help organizations structure and govern their data, adopt AI safely, strengthen cybersecurity, and choose the right technology vendors, then turn that work into reporting leaders can act on.",
+    a: "GloCon Solutions is a minority-owned consultancy in Saint Louis, Missouri and Laguna Beach, California. We help organizations structure and govern their data, adopt AI safely, strengthen cybersecurity, and choose the right technology vendors, then turn that work into reporting leaders can act on.",
   },
   {
     q: "Who founded GloCon Solutions?",

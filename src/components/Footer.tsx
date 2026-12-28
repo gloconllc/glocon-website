@@ -23,7 +23,7 @@ export default function Footer() {
           <div style={{ display: "grid", gap: 12 }}>
             <p style={{ fontFamily: "var(--font-display)", fontWeight: 600, fontSize: 22 }}>GloCon Solutions</p>
             <p className="muted" style={{ maxWidth: 320 }}>Business intelligence that tells the story behind the data.</p>
-            <p className="t-label">Minority-owned · Laguna Beach, California</p>
+            <p className="t-label">Minority-owned · Saint Louis, Missouri and Laguna Beach, California</p>
           </div>
           <nav aria-label="Footer" style={{ display: "grid", gap: 8, alignContent: "start" }}>
             <p className="t-label">Explore</p>

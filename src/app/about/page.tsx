@@ -5,7 +5,7 @@ import { serviceAreas } from "@/lib/content";
 export const metadata: Metadata = {
   title: "About GloCon Solutions",
   description:
-    "GloCon stands for global connections. A minority-owned consultancy in Laguna Beach, California, connecting data, AI, and governance for leadership teams.",
+    "GloCon stands for global connections. A minority-owned consultancy in Saint Louis, Missouri and Laguna Beach, California, connecting data, AI, and governance for leadership teams.",
   alternates: { canonical: "/about" },
 };
 
@@ -22,7 +22,7 @@ export default function About() {
       <PageHero
         eyebrow="About"
         title="GloCon stands for global connections"
-        lead="We are a minority-owned consultancy in Laguna Beach, California. We connect data, systems, and people so organizations can see clearly and act with confidence."
+        lead="We are a minority-owned consultancy in Saint Louis, Missouri and Laguna Beach, California. We connect data, systems, and people so organizations can see clearly and act with confidence."
       />
       <section className="band">
         <div className="wrap">

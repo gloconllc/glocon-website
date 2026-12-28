@@ -32,7 +32,7 @@ export default function Privacy() {
             <h2>Changes</h2>
             <p>We will post any changes to this policy on this page with a new effective date.</p>
             <h2>Contact</h2>
-            <p>GloCon Solutions, LLC, Laguna Beach, California. Email John.Picou@gloconsolutions.com.</p>
+            <p>GloCon Solutions, LLC, Saint Louis, Missouri and Laguna Beach, California. Email John.Picou@gloconsolutions.com.</p>
           </article>
         </div>
       </section>

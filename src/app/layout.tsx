@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     template: "%s | GloCon Solutions",
   },
   description:
-    "GloCon Solutions is a minority-owned consultancy in Laguna Beach, California, connecting data, AI, and governance so leadership teams can act on what their data shows.",
+    "GloCon Solutions is a minority-owned consultancy in Saint Louis, Missouri and Laguna Beach, California, connecting data, AI, and governance so leadership teams can act on what their data shows.",
   openGraph: {
     title: "GloCon Solutions",
     description: "Business intelligence that tells the story behind the data.",
@@ -55,9 +55,12 @@ const orgJsonLd = {
       url: SITE,
       logo: `${SITE}/glocon-mark.png`,
       description:
-        "Minority-owned consultancy in Laguna Beach, California, specializing in business intelligence, data architecture and governance, AI strategy and enablement, cybersecurity strategy, and vendor selection.",
+        "Minority-owned consultancy in Saint Louis, Missouri and Laguna Beach, California, specializing in business intelligence, data architecture and governance, AI strategy and enablement, cybersecurity strategy, and vendor selection.",
       slogan: "Data you can decide on.",
-      address: { "@type": "PostalAddress", addressLocality: "Laguna Beach", addressRegion: "CA", addressCountry: "US" },
+      address: [
+        { "@type": "PostalAddress", addressLocality: "Saint Louis", addressRegion: "MO", addressCountry: "US" },
+        { "@type": "PostalAddress", addressLocality: "Laguna Beach", addressRegion: "CA", addressCountry: "US" },
+      ],
       areaServed: [{ "@type": "AdministrativeArea", name: "Orange County, California" }, { "@type": "Country", name: "United States" }],
       email: "John.Picou@gloconsolutions.com",
       telephone: "+1-949-309-1826",

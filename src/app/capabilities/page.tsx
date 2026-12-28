@@ -16,7 +16,7 @@ export default function CapabilityStatement() {
           <div style={{ display: "grid", gap: 12 }}>
             <p className="t-label">Capability statement</p>
             <h1 className="t-display">GloCon Solutions, LLC</h1>
-            <p className="muted lead">Minority-owned business intelligence, AI, and cybersecurity consultancy. Laguna Beach, California.</p>
+            <p className="muted lead">Minority-owned business intelligence, AI, and cybersecurity consultancy. Saint Louis, Missouri and Laguna Beach, California.</p>
           </div>
           <PrintButton />
         </div>
