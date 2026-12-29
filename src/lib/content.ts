@@ -153,26 +153,29 @@ export const steps = [
 ];
 
 export const results = [
-  { value: "2,000+", text: "production databases (approximately 6 TB) managed for 24/7 clinical systems", sector: "Healthcare", key: false },
-  { value: "60,000+", text: "duplicate records removed to restore reporting integrity", sector: "Child welfare", key: false },
+  { value: "16 years", text: "building data, analytics, AI, and technology systems that leaders use to decide", sector: "Business intelligence and AI", key: true },
+  { value: "1,000s", text: "of datasets integrated, cleaned, and governed across several data industries", sector: "Data engineering", key: false },
+  { value: "Millions", text: "of geolocation records and data points turned into location intelligence", sector: "Geospatial analytics", key: false },
+  { value: "2,000+", text: "production databases run for 24/7 emergency and surgical systems", sector: "Healthcare", key: false },
   { value: "$107,000", text: "saved through a database platform migration", sector: "Child welfare", key: false },
   { value: "40%", text: "under budget on a multi-location technology unification", sector: "Child welfare", key: false },
   { value: "165,000", text: "monthly visitors served by an AI content platform", sector: "Destination marketing", key: true },
-  { value: "100+", text: "applications released through the software development life cycle", sector: "Telecommunications", key: false },
+  { value: "20+ years", text: "in information technology, including six years leading IT security at a national provider", sector: "Cybersecurity", key: false },
+  { value: "100+", text: "applications released to production through the software development life cycle", sector: "Telecommunications", key: false },
 ];
 
 export const resultsNote =
-  "Results from the founders' careers, by industry, as listed on their public LinkedIn profiles (December 2026). Employer and client names are withheld.";
+  "Highlights from the founders' careers, as stated by the founders and listed on their LinkedIn profiles (December 2026). Employer and client names are withheld.";
 
 export const people = [
   {
     name: "John Picou",
     tags: ["Co-founder", "BI, data, and AI"],
     short:
-      "John has spent more than 15 years connecting data, AI, and governance into decision-ready intelligence across healthcare, child welfare, agriculture, and destination marketing. He serves on the TTRA Board of Directors.",
+      "John has spent 16 years connecting data, AI, and governance into decision-ready intelligence across healthcare, child welfare, agriculture, destination marketing, and technology. He has integrated thousands of datasets and millions of geolocation data points, and serves on the TTRA Board of Directors.",
     full: [
       "John leads GloCon's business intelligence, data architecture, and AI practice. He calls his approach an Enterprise Operating System: data pipelines, AI models, governance structures, and operational processes connected into one intelligence framework.",
-      "In healthcare, he managed more than 2,000 production databases supporting 24/7 emergency and surgical systems. In child welfare, he removed more than 60,000 duplicate records, reduced annual budget overages by 15 to 20 percent, and delivered a multi-location technology unification 40 percent under budget.",
+      "Across his career he has integrated, cleaned, and governed thousands of datasets in several data industries, and turned millions of geolocation records and data points into location intelligence. In healthcare, he managed more than 2,000 production databases supporting 24/7 emergency and surgical systems. In child welfare, he restored reporting integrity, reduced annual budget overages by 15 to 20 percent, and delivered a multi-location technology unification 40 percent under budget.",
       "He leads data, AI, and technology strategy in destination marketing. Since June 2026, he has served on the Board of Directors of TTRA, the Travel and Tourism Research Association, representing the research, data, and technology practice.",
     ],
     creds: [

@@ -102,7 +102,7 @@ export const consulting: ConsultingPage[] = [
       { name: "Economic impact analysis", what: "Models that estimate visitor spend, ripple effects, taxes, and jobs, with every input sourced.", example: "For example: a one-more-night model that estimates the added spend when visitors extend their stay. Try one in our data lab." },
     ],
     tools: ["Power BI", "Microsoft Fabric", "Snowflake", "SQL", "Python", "D3", "Excel"],
-    lead: "Led by John Picou, who has spent more than 15 years in business intelligence across healthcare, child welfare, agriculture, and destination marketing.",
+    lead: "Led by John Picou, who has spent 16 years in business intelligence across healthcare, child welfare, agriculture, and destination marketing.",
     faqs: [
       { q: "What does a business intelligence consultant do?", a: "A BI consultant connects your data sources, defines your metrics, and builds the dashboards and reports leadership uses to decide. GloCon also sets up the quality checks that keep those numbers right." },
       { q: "Do we need new software?", a: "Usually not. We start with what you own, such as Excel, Microsoft 365, or Power BI, and recommend new tools only when the need is clear." },
