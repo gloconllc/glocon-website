@@ -34,7 +34,7 @@ const faqs = [
   },
   {
     q: "Who founded GloCon Solutions?",
-    a: "John Picou and Michael Stewart. John leads business intelligence, data architecture, and AI, and serves on the Board of Directors of the Travel and Tourism Research Association. Michael leads cybersecurity and risk, with six years leading IT security at a national telecommunications provider, and is a Certified Third Party Risk Professional.",
+    a: "John Picou and Michael Stewart. John leads business intelligence, data architecture, and AI, and serves on the International Board of Directors of the Travel and Tourism Research Association and on the GWTTRA board. Michael leads cybersecurity and risk, with six years leading IT security at a national telecommunications provider, and is a Certified Third Party Risk Professional.",
   },
   {
     q: "Can GloCon help us adopt AI safely?",

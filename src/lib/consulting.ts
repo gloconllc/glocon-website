@@ -234,7 +234,7 @@ export const consulting: ConsultingPage[] = [
     title: "Tourism analytics consultant: destination, hotel, and economic impact intelligence",
     h1: "Tourism and destination analytics boards can read in minutes",
     answer:
-      "GloCon Solutions provides tourism and destination analytics for destination marketing organizations, tourism improvement districts, venues, and hotels: visitor and lodging dashboards, feeder-market analysis, length-of-stay and economic impact models, event impact reporting, and weekly intelligence packages for boards. Our BI lead serves on the Board of Directors of the Travel and Tourism Research Association.",
+      "GloCon Solutions provides tourism and destination analytics for destination marketing organizations, tourism improvement districts, venues, and hotels: visitor and lodging dashboards, feeder-market analysis, length-of-stay and economic impact models, event impact reporting, and weekly intelligence packages for boards. Our BI lead serves on the International Board of Directors of the Travel and Tourism Research Association and on the GWTTRA board.",
     signs: [
       "Your board wants proof of the return on tourism funding",
       "Lodging, visitor, and spend data sit in separate vendor reports",
@@ -248,7 +248,7 @@ export const consulting: ConsultingPage[] = [
       { name: "Weekly intelligence packages", what: "Newsletter, PDF, and live dashboard updated on a schedule.", example: "For example: a weekly report to a destination executive assembled from automated data feeds." },
     ],
     tools: ["Lodging performance data", "Visitor location data", "Web analytics", "Tourism economic models", "Power BI and D3"],
-    lead: "Led by John Picou, member of the TTRA Board of Directors, representing the research, data, and technology practice.",
+    lead: "Led by John Picou, member of the TTRA International Board of Directors and the GWTTRA board.",
     faqs: [
       { q: "Do you work with tourism improvement districts?", a: "Yes. We build reporting for districts, destination organizations, venues, and hotels, sized to the budget." },
       { q: "Can you estimate the economic impact of an event?", a: "Yes. We build impact estimates from attendance, nights, and spending, with every input sourced and every assumption written down." },

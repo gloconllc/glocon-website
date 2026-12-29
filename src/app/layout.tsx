@@ -96,7 +96,10 @@ const orgJsonLd = {
       sameAs: ["https://www.linkedin.com/in/johnpicou/"],
       email: "John.Picou@gloconsolutions.com",
       knowsAbout: ["Business intelligence", "Data architecture", "Data governance", "AI strategy", "AI enablement", "AI agents and custom applications", "Statistical decision modeling", "Tourism analytics", "Economic impact analysis", "Geospatial analytics", "Database administration", "Predictive analytics", "Data engineering"],
-      memberOf: { "@type": "Organization", name: "Travel and Tourism Research Association (TTRA)", description: "Board of Directors" },
+      memberOf: [
+        { "@type": "Organization", name: "Travel and Tourism Research Association (TTRA)", description: "International Board of Directors" },
+        { "@type": "Organization", name: "GWTTRA", description: "Board member" },
+      ],
       hasCredential: [
         { "@type": "EducationalOccupationalCredential", name: "MCSE: Data Management and Analytics (Microsoft)" },
         { "@type": "EducationalOccupationalCredential", name: "Executive Decision Making with Data Science (UC Berkeley Haas Executive Education)" },

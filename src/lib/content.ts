@@ -152,19 +152,24 @@ export const steps = [
   { title: "Tell the story", body: "We deliver the insight in the format your audience reads, with a clear next step." },
 ];
 
+// Each highlight belongs to a practice we sell, so proof always matches the service.
+// slug points to the matching consulting page; sector is the practice label shown.
 export const results = [
-  { value: "16 years", text: "building data, analytics, AI, and technology systems that leaders use to decide", sector: "Business intelligence and AI", key: true },
-  { value: "1,000s", text: "of datasets integrated, cleaned, and governed across several data industries", sector: "Data engineering", key: false },
-  { value: "Millions", text: "of geolocation records and data points turned into location intelligence", sector: "Geospatial analytics", key: false },
-  { value: "$250,000+", text: "saved by cutting a three-building consolidation project about 40% through negotiation", sector: "Child welfare", key: true },
-  { value: "$200,000+", text: "saved through budget forecasting that cut unnecessary spending 15%", sector: "Child welfare", key: false },
-  { value: "$107,000", text: "saved by migrating to a new data management platform", sector: "Child welfare", key: false },
-  { value: "20%", text: "lower IT risk level, clearing the way for national accreditation", sector: "Child welfare", key: false },
-  { value: "30+", text: "data sources centralized so every department could retrieve its own data", sector: "Destination marketing", key: false },
-  { value: "50%", text: "less third-party IT support after launching an internal help desk", sector: "Destination marketing", key: false },
-  { value: "165,000", text: "monthly visitors served by an AI content platform", sector: "Destination marketing", key: true },
-  { value: "20+ years", text: "in information technology, including six years leading IT security at a national provider", sector: "Cybersecurity", key: false },
-  { value: "100+", text: "applications released to production through the software development life cycle", sector: "Telecommunications", key: false },
+  { value: "16 years", text: "of building business intelligence: dashboards, KPI frameworks, and executive reporting", sector: "Business intelligence", slug: "business-intelligence-consultant", key: true },
+  { value: "$200,000+", text: "saved through budget forecasting that cut unnecessary spending 15%", sector: "Business intelligence", slug: "business-intelligence-consultant", key: false },
+  { value: "1,000s", text: "of datasets integrated, cleaned, and governed across several data industries", sector: "Data governance", slug: "data-governance-consultant", key: true },
+  { value: "30+", text: "data sources centralized, each with a named data steward, so every department retrieves its own data", sector: "Data governance", slug: "data-governance-consultant", key: false },
+  { value: "140,000", text: "records repaired: 60,000 duplicates removed and 80,000 completed with accurate data", sector: "Data integrity", slug: "data-governance-consultant", key: false },
+  { value: "$107,000", text: "saved by migrating to a new data management platform", sector: "Data architecture", slug: "data-governance-consultant", key: false },
+  { value: "Millions", text: "of geolocation records and data points turned into visitor and market intelligence", sector: "Tourism analytics", slug: "tourism-analytics-consultant", key: false },
+  { value: "165,000", text: "monthly visitors served by an AI content platform", sector: "AI strategy", slug: "ai-consultant", key: true },
+  { value: "Org-wide", text: "AI rollout with connectors, written guardrails, and weekly hands-on training", sector: "AI strategy", slug: "ai-consultant", key: false },
+  { value: "Agents", text: "and apps built to run real work, from a personal executive assistant to a data catalog concierge", sector: "AI agents and apps", slug: "ai-agent-development", key: false },
+  { value: "20%", text: "lower IT risk level, clearing the way for national accreditation", sector: "Cybersecurity", slug: "cybersecurity-consultant", key: false },
+  { value: "6 years", text: "leading IT security at a national telecommunications and cable provider", sector: "Cybersecurity", slug: "cybersecurity-consultant", key: false },
+  { value: "50%", text: "less outside IT support after launching an internal help desk", sector: "IT strategy", slug: "technology-strategy-consultant", key: false },
+  { value: "100+", text: "applications released to production through the software development life cycle", sector: "IT strategy", slug: "technology-strategy-consultant", key: false },
+  { value: "$250,000+", text: "saved by negotiating a three-building consolidation about 40% under budget", sector: "Vendor negotiation", slug: "vendor-selection-consultant", key: true },
 ];
 
 export const resultsNote =
@@ -175,12 +180,12 @@ export const people = [
     name: "John Picou",
     tags: ["Co-founder", "BI, data, and AI"],
     short:
-      "John has spent 16 years connecting data, AI, and governance into decision-ready intelligence across healthcare, child welfare, agriculture, destination marketing, and technology. He has integrated thousands of datasets and millions of geolocation data points, and serves on the TTRA Board of Directors.",
+      "John has spent 16 years connecting data, AI, and governance into decision-ready intelligence across healthcare, child welfare, agriculture, destination marketing, and technology. He has integrated thousands of datasets and millions of geolocation data points, and serves on the TTRA International Board of Directors and the GWTTRA board.",
     full: [
       "John leads GloCon's business intelligence, data architecture, and AI practice. He calls his approach an Enterprise Operating System: data pipelines, AI models, governance structures, and operational processes connected into one intelligence framework.",
       "Over 16 years he has integrated, cleaned, and governed thousands of datasets across several data industries and turned millions of geolocation records and data points into location intelligence. He started as a database administrator in agriculture and healthcare, keeping more than 2,000 production databases running for 24/7 clinical systems, and built a central database connecting every online course for a university doctoral program.",
       "In child welfare, he led data management and business intelligence: a forecast of children served that helped secure more funding, a three-building consolidation delivered about 40% under budget, more than $200,000 in savings from budget forecasting, and a 20% lower IT risk level that cleared the way for national accreditation.",
-      "In destination marketing, he leads business intelligence and technology as one function: 30 data sources centralized for every department, an internal help desk that halved outside support costs, AI platforms and dashboards for executives and partners, and an organization-wide AI rollout. He has studied global IT development in China, Costa Rica, Brazil, Jordan, and the United Arab Emirates, served on an advisory board at UC Santa Barbara, and since June 2026 has served on the Board of Directors of TTRA, the Travel and Tourism Research Association.",
+      "In destination marketing, he leads business intelligence and technology as one function: 30 data sources centralized for every department, an internal help desk that halved outside support costs, AI platforms and dashboards for executives and partners, and an organization-wide AI rollout. He has studied global IT development in China, Costa Rica, Brazil, Jordan, and the United Arab Emirates, and serves on the International Board of Directors of TTRA, the Travel and Tourism Research Association, and on the GWTTRA board.",
     ],
 
     creds: [

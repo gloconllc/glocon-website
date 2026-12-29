@@ -39,7 +39,7 @@ ${capabilities.map((c) => `- ${c.title}: ${c.summary}${c.example ? ` ${c.example
 export function llmsFull() {
   return `${intro}
 ${founders}
-## Results from the founders' careers
+## Proof by practice, from the founders' work
 ${results.map((r) => `- ${r.value} ${r.text} (${r.sector})`).join("\n")}
 
 ## Consulting services, each with an example

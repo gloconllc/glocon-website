@@ -42,7 +42,7 @@ export default function Destinations() {
           <div style={{ display: "grid", gap: 16, alignContent: "start" }}>
             <h2 className="t-display">The questions we answer first</h2>
             <ul style={{ margin: 0, paddingLeft: 20, display: "grid", gap: 10 }}>{questions.map((q) => <li key={q} className="muted lead">{q}</li>)}</ul>
-            <p className="muted">Our founders have built this reporting for destination organizations firsthand, and one of them serves on the Board of Directors of the Travel and Tourism Research Association.</p>
+            <p className="muted">Our founders have built this reporting for destination organizations firsthand, and one of them serves on the International Board of Directors of the Travel and Tourism Research Association and on the GWTTRA board.</p>
           </div>
           <div className="plate" style={{ display: "grid", gap: 8 }}>
             <p className="t-title">How does leisure demand compare with group demand?</p>

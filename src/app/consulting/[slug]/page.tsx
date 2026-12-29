@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { PageHero, CtaBand, SectionHead } from "@/components/ui";
 import { consulting, getConsulting } from "@/lib/consulting";
+import { results } from "@/lib/content";
 
 const SITE = "https://gloconsolutions.com";
 
@@ -102,6 +103,26 @@ export default async function ConsultingPage({ params }: { params: Promise<{ slu
           </div>
         </div>
       </section>
+
+      {results.some((r) => r.slug === c.slug) && (
+        <section className="dark band">
+          <div className="wrap" style={{ display: "grid", gap: 32 }}>
+            <div style={{ display: "grid", gap: 12, maxWidth: 760 }}>
+              <p className="t-label">Proof from our work</p>
+              <h2 className="t-display">What we have already built</h2>
+            </div>
+            <div className="results-grid">
+              {results.filter((r) => r.slug === c.slug).map((r) => (
+                <div key={r.value} className="result">
+                  <span className="t-display" style={{ color: r.key ? "var(--signal)" : "var(--paper)", whiteSpace: "nowrap" }}>{r.value}</span>
+                  <p>{r.text}</p>
+                  <span className="t-label">{r.sector}</span>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
 
       <section className="band">
         <div className="wrap split">
