@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
 import { PageHero, CtaBand } from "@/components/ui";
+import Link from "next/link";
 import { capabilities, compliance } from "@/lib/content";
+import { consultingFor } from "@/lib/consulting";
 
 export const metadata: Metadata = {
   title: "Services: business intelligence, data, AI, and cybersecurity consulting",
   description:
-    "Business intelligence and analytics, data architecture and governance, AI strategy and enablement, cybersecurity and risk, IT strategy, and destination and tourism intelligence.",
+    "Business intelligence and analytics, data architecture and governance, AI strategy and enablement, custom AI agents and apps, cybersecurity and risk, IT strategy, vendor selection, and destination and tourism intelligence, with an example of each.",
   alternates: { canonical: "/services" },
 };
 
@@ -19,12 +21,13 @@ export default function Services() {
       />
       <section className="band">
         <div className="wrap" style={{ display: "grid", gap: 32 }}>
-          {capabilities.map((c, i) => (
+          {capabilities.map((c) => (
             <article key={c.slug} id={c.slug} className="card split" style={{ scrollMarginTop: 96 }}>
               <div style={{ display: "grid", gap: 12, alignContent: "start" }}>
-                <span className="t-label">{String(i + 1).padStart(2, "0")}</span>
-                <h2 className="t-heading">{c.title}</h2>
+                                <h2 className="t-heading">{c.title}</h2>
                 <p className="muted">{c.summary}</p>
+                {c.example && <p className="example-note">{c.example}</p>}
+                {consultingFor(c.slug) && <p><Link href={`/consulting/${consultingFor(c.slug)!.slug}`} className="text-link">More on {consultingFor(c.slug)!.search}</Link></p>}
               </div>
               <div>
                 <p className="t-label" style={{ marginBottom: 12 }}>What we deliver</p>

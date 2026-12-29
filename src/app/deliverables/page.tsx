@@ -35,6 +35,7 @@ export default function Deliverables() {
                   <div key={it.name} className="card" style={{ display: "grid", gap: 8, alignContent: "start" }}>
                     <h3 className="t-title">{it.name}</h3>
                     <p className="muted">{it.what}</p>
+                    {"example" in it && it.example && <p className="example-note">{it.example}</p>}
                   </div>
                 ))}
               </div>

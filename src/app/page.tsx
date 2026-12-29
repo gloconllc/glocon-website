@@ -7,6 +7,7 @@ import SegmentDotPlot from "@/components/charts/SegmentDotPlot";
 import { Eyebrow, SectionHead, CtaBand } from "@/components/ui";
 import { capabilities, results, resultsNote, steps, pathway } from "@/lib/content";
 import { insights } from "@/lib/insights";
+import { consulting, consultingFor } from "@/lib/consulting";
 
 const sizes = [
   {
@@ -111,11 +112,26 @@ export default function Home() {
                 <div style={{ display: "grid", gap: 16, maxWidth: 560 }}>
                   <h3 className="t-heading">{c.title}</h3>
                   <p className="muted">{c.summary}</p>
-                  <p><Link href={`/services#${c.slug}`} className="text-link">Learn more</Link></p>
+                  {c.example && <p className="example-note">{c.example}</p>}
+                  <p><Link href={consultingFor(c.slug) ? `/consulting/${consultingFor(c.slug)!.slug}` : `/services#${c.slug}`} className="text-link">Learn more</Link></p>
                 </div>
                 <div className="practice-viz"><Reveal><MiniViz kind={c.slug} /></Reveal></div>
               </article>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Find a consultant */}
+      <section className="band" style={{ paddingTop: 0 }}>
+        <div className="wrap" style={{ display: "grid", gap: 24 }}>
+          <div style={{ display: "grid", gap: 12, maxWidth: 760 }}>
+            <Eyebrow>Find the help you need</Eyebrow>
+            <h2 className="t-heading">One firm for AI, data, security, technology, and vendor decisions</h2>
+            <p className="muted">If you need someone to talk to and a strategy that works, start with the help you are looking for. Every page shows what we do and an example of each.</p>
+          </div>
+          <div style={{ display: "flex", flexWrap: "wrap", gap: 8 }}>
+            {consulting.map((c) => <Link key={c.slug} href={`/consulting/${c.slug}`} className="chip">{c.search.charAt(0).toUpperCase() + c.search.slice(1)}</Link>)}
           </div>
         </div>
       </section>

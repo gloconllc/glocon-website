@@ -22,6 +22,7 @@ export const contacts = [
 export const capabilities = [
   {
     slug: "business-intelligence",
+    example: "For example: a monthly executive dashboard that joins lodging, visitor, web, and sales data, with a written summary at the top of every page.",
     title: "Business intelligence and analytics",
     summary:
       "Executive and civic dashboards, KPI frameworks, predictive analytics, and partner ROI reporting that leadership can act on.",
@@ -35,6 +36,7 @@ export const capabilities = [
   },
   {
     slug: "data-architecture",
+    example: "For example: a data catalog and metric dictionary, plus automated pipelines with a quality gate that stops a missing value before it reaches the board deck.",
     title: "Data architecture and governance",
     summary:
       "Pipelines, data quality remediation, and platform migration on Azure, AWS, Microsoft Fabric, and Snowflake, governed before deployment.",
@@ -48,6 +50,7 @@ export const capabilities = [
   },
   {
     slug: "ai-enablement",
+    example: "For example: an AI readiness assessment that scores every department, then an organization-wide AI rollout with guardrails and a weekly training bootcamp.",
     title: "AI strategy and enablement",
     summary:
       "AI readiness assessments, AI content and reporting platforms, and clear policy for how AI is used, recorded, and consented to.",
@@ -61,6 +64,7 @@ export const capabilities = [
   },
   {
     slug: "agents-apps",
+    example: "For example: a personal executive assistant that briefs you each morning, or a selection engine that recommends an option only at 95% confidence.",
     title: "Custom agents and applications",
     summary:
       "AI agents and purpose-built apps that run your processes, workflows, and selections end to end, with statistical methods and proven algorithms behind every decision.",
@@ -74,6 +78,7 @@ export const capabilities = [
   },
   {
     slug: "cybersecurity",
+    example: "For example: a risk assessment that rates the top six risks before and after new controls, plus a vendor risk program that tiers every supplier.",
     title: "Cybersecurity and risk",
     summary:
       "IT security leadership, governance, risk, and compliance programs, and third-party risk management.",
@@ -87,6 +92,7 @@ export const capabilities = [
   },
   {
     slug: "it-strategy",
+    example: "For example: a multi-location technology unification delivered 40% under budget, and more than 100 applications released to production.",
     title: "IT strategy and delivery",
     summary:
       "Technology unification, release management, vendor and procurement management, and Microsoft 365 environments.",
@@ -96,10 +102,13 @@ export const capabilities = [
       "Release management and delivery",
       "Vendor selection, procurement, and contract management",
       "Websites and web applications",
+      "Database administration and reliability",
+      "Quality assurance, testing, and project management",
     ],
   },
   {
     slug: "destination-intelligence",
+    example: "For example: an event impact calculator and a weekly destination intelligence package for a board.",
     title: "Destination and tourism intelligence",
     summary:
       "Feeder-market analysis, visitor and lodging insight, and economic impact reporting for destination organizations.",
@@ -420,11 +429,11 @@ export const pathway = [
     stage: "Data foundation",
     lead: "Every AI tool and dashboard is only as good as the data underneath it. We start here.",
     items: [
-      { name: "Data structuring", what: "Messy exports, spreadsheets, and system tables reshaped into clean, related models that can be queried and trusted." },
-      { name: "Data dictionaries and catalogs", what: "Every dataset and metric documented in plain language: what it means, where it lives, who owns it, and how it is calculated." },
-      { name: "Data governance", what: "Ownership, access rules, approval paths, and shared definitions that keep every department measuring the same way." },
-      { name: "Data infrastructure", what: "Connectors, pipelines, and a central reporting layer that join many systems into one source of truth." },
-      { name: "Data integrity", what: "Validation rules, duplicate detection, reconciliation, and anomaly flags so numbers hold up when leadership asks." },
+      { name: "Data structuring", what: "Messy exports, spreadsheets, and system tables reshaped into clean, related models that can be queried and trusted.", example: "For example: 30 monthly vendor spreadsheets reshaped into one related model that a dashboard can query." },
+      { name: "Data dictionaries and catalogs", what: "Every dataset and metric documented in plain language: what it means, where it lives, who owns it, and how it is calculated.", example: "For example: a catalog listing every reporting source with its owner and refresh schedule, and a dictionary that defines each metric once." },
+      { name: "Data governance", what: "Ownership, access rules, approval paths, and shared definitions that keep every department measuring the same way.", example: "For example: named data owners, role-based access, and a quarterly governance review." },
+      { name: "Data infrastructure", what: "Connectors, pipelines, and a central reporting layer that join many systems into one source of truth.", example: "For example: scheduled pipelines that load vendor reports into one governed reporting layer." },
+      { name: "Data integrity", what: "Validation rules, duplicate detection, reconciliation, and anomaly flags so numbers hold up when leadership asks.", example: "For example: a cleanup that removed more than 60,000 duplicate records." },
     ],
     skills: ["Data modeling", "Metric design", "Pipeline engineering", "Quality assurance"],
   },
@@ -433,17 +442,17 @@ export const pathway = [
     stage: "AI strategy and enablement",
     lead: "Once the data is ready, we help your team put AI to work safely, starting with the wins that pay back fastest.",
     items: [
-      { name: "AI readiness assessment", what: "Staff surveys, department interviews, and an evidence-labeled readiness score with a clear action plan." },
-      { name: "Opportunity prioritization", what: "Every use case scored for value and effort, sorted into quick wins and long-term changes, and sequenced into delivery waves." },
-      { name: "Organization-wide rollout", what: "A managed AI workspace with connectors, permissions, branded templates, and written guardrails." },
-      { name: "Training and adoption", what: "Hands-on bootcamps, weekly sessions, office hours, and role-based guides so people use the tools well." },
-      { name: "Workflow automation and agents", what: "Recurring reports, digests, approvals, and triage that run on their own, with a person approving what matters." },
-      { name: "Custom agents and applications", what: "Agents and apps that run a process end to end, from a personal executive assistant to case tracking, data catalog upkeep, and guided services, with a person approving what matters." },
-      { name: "Decision and selection engines", what: "Choices backed by statistical methods and proven algorithms, with a confidence level on every recommendation and low-confidence cases routed to a person." },
-      { name: "Custom AI assistants and bots", what: "Assistants that answer from your own documents and data, for staff or customers, on your website, in Teams, or inside ChatGPT, Claude, and Copilot." },
-      { name: "ChatGPT, Claude, and Copilot setup", what: "Business accounts configured and connected to your tools, with company knowledge, templates, permissions, and training so every team uses them well." },
-      { name: "ChatGPT ads and AI-assisted campaigns", what: "Ads set up in ChatGPT and other AI channels, creative drafted with AI and approved by your team, and conversion tracking with a dashboard that shows what each dollar returned." },
-      { name: "AI search visibility", what: "Make your organization easy for ChatGPT, Gemini, Claude, Perplexity, and Google to find and cite: crawler access, structured data, answer-first content, and search console setup." },
+      { name: "AI readiness assessment", what: "Staff surveys, department interviews, and an evidence-labeled readiness score with a clear action plan.", example: "For example: a survey of every department and leader interviews, scored into a report with five quick wins." },
+      { name: "Opportunity prioritization", what: "Every use case scored for value and effort, sorted into quick wins and long-term changes, and sequenced into delivery waves.", example: "For example: 40 use cases on a value and effort matrix with a 90-day first wave." },
+      { name: "Organization-wide rollout", what: "A managed AI workspace with connectors, permissions, branded templates, and written guardrails.", example: "For example: an AI workspace connected to email, calendars, and shared files, with branded templates." },
+      { name: "Training and adoption", what: "Hands-on bootcamps, weekly sessions, office hours, and role-based guides so people use the tools well.", example: "For example: a weekly bootcamp where every session ends with a working automation." },
+      { name: "Workflow automation and agents", what: "Recurring reports, digests, approvals, and triage that run on their own, with a person approving what matters.", example: "For example: a daily task digest assembled from email and calendars." },
+      { name: "Custom agents and applications", what: "Agents and apps that run a process end to end, from a personal executive assistant to case tracking, data catalog upkeep, and guided services, with a person approving what matters.", example: "For example: a personal executive assistant that drafts replies in your voice for approval." },
+      { name: "Decision and selection engines", what: "Choices backed by statistical methods and proven algorithms, with a confidence level on every recommendation and low-confidence cases routed to a person.", example: "For example: three options compared with 95% confidence ranges and a recommendation only when they separate." },
+      { name: "Custom AI assistants and bots", what: "Assistants that answer from your own documents and data, for staff or customers, on your website, in Teams, or inside ChatGPT, Claude, and Copilot.", example: "For example: a data concierge that answers staff questions from approved sources and cites each one." },
+      { name: "ChatGPT, Claude, and Copilot setup", what: "Business accounts configured and connected to your tools, with company knowledge, templates, permissions, and training so every team uses them well.", example: "For example: business accounts with company knowledge, permissions, and role-based templates." },
+      { name: "ChatGPT ads and AI-assisted campaigns", what: "Ads set up in ChatGPT and other AI channels, creative drafted with AI and approved by your team, and conversion tracking with a dashboard that shows what each dollar returned.", example: "For example: a ChatGPT ad campaign with conversion tracking and a return-on-spend dashboard." },
+      { name: "AI search visibility", what: "Make your organization easy for ChatGPT, Gemini, Claude, Perplexity, and Google to find and cite: crawler access, structured data, answer-first content, and search console setup.", example: "For example: AI crawler access, structured business data, and answer-first service pages, like this site." },
     ],
     skills: ["Readiness frameworks", "ROI modeling", "Prompt and agent design", "Change management", "Search and AI visibility"],
   },
@@ -452,11 +461,11 @@ export const pathway = [
     stage: "Cybersecurity strategy",
     lead: "More data and more AI mean more to protect. We build the controls in, not on.",
     items: [
-      { name: "Security governance", what: "Policies, roles, and an operating rhythm that leadership can see and auditors can follow." },
-      { name: "Access and identity controls", what: "Role-based access, multifactor sign-in, and least-privilege rules across every system and AI tool." },
-      { name: "AI and data guardrails", what: "Clear rules for what data AI may touch, what stays read-only, and where a human must approve." },
-      { name: "Awareness training", what: "Phishing simulations and short, practical training that changes behavior across the whole team." },
-      { name: "Compliance readiness", what: "Controls mapped to the frameworks your industry answers to, with evidence ready before anyone asks." },
+      { name: "Security governance", what: "Policies, roles, and an operating rhythm that leadership can see and auditors can follow.", example: "For example: a policy set with acceptable use, access, incident response, and AI data handling." },
+      { name: "Access and identity controls", what: "Role-based access, multifactor sign-in, and least-privilege rules across every system and AI tool.", example: "For example: multifactor sign-in everywhere and credentials for automated jobs kept in a key vault." },
+      { name: "AI and data guardrails", what: "Clear rules for what data AI may touch, what stays read-only, and where a human must approve.", example: "For example: a browser automation guardrail with confirmation before any submit, send, or delete." },
+      { name: "Awareness training", what: "Phishing simulations and short, practical training that changes behavior across the whole team.", example: "For example: monthly phishing simulations with a click-rate trend for leadership." },
+      { name: "Compliance readiness", what: "Controls mapped to the frameworks your industry answers to, with evidence ready before anyone asks.", example: "For example: a control map for HIPAA, PCI, or Sarbanes-Oxley with current evidence for each control." },
     ],
     skills: ["Risk assessment", "Identity management", "Policy writing", "Compliance mapping"],
   },
@@ -465,11 +474,11 @@ export const pathway = [
     stage: "Vendor and technology selection",
     lead: "The right product beats the most popular one. We find it, negotiate it, and make it work for you.",
     items: [
-      { name: "Needs definition", what: "Requirements written from how your people actually work, not from a vendor's feature list." },
-      { name: "Market scan and comparison", what: "Side-by-side evaluations of products and services on cost, fit, security, and support." },
-      { name: "Contract and renewal support", what: "Pricing, terms, and renewal timing reviewed so you pay for what you use." },
-      { name: "Implementation oversight", what: "Vendor work managed against clear milestones, so the product goes live as promised." },
-      { name: "Ongoing vendor management", what: "Performance reviews and relationship management that keep partners accountable." },
+      { name: "Needs definition", what: "Requirements written from how your people actually work, not from a vendor's feature list.", example: "For example: a requirements document from staff interviews that vendors answer line by line." },
+      { name: "Market scan and comparison", what: "Side-by-side evaluations of products and services on cost, fit, security, and support.", example: "For example: three platforms compared on three-year cost, security, and support." },
+      { name: "Contract and renewal support", what: "Pricing, terms, and renewal timing reviewed so you pay for what you use.", example: "For example: overlapping subscriptions consolidated before a renewal date." },
+      { name: "Implementation oversight", what: "Vendor work managed against clear milestones, so the product goes live as promised.", example: "For example: weekly milestone reviews with the vendor until go-live." },
+      { name: "Ongoing vendor management", what: "Performance reviews and relationship management that keep partners accountable.", example: "For example: a quarterly vendor scorecard on uptime, support, and cost." },
     ],
     skills: ["Requirements analysis", "Procurement", "Negotiation", "Project management"],
   },

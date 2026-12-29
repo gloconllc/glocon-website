@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { capabilities } from "@/lib/content";
+import { consultingFor } from "@/lib/consulting";
 
 const links = [
   { href: "/deliverables", label: "Deliverables" },
@@ -46,13 +47,13 @@ export default function Navbar() {
             <div id="mega" className={`mega${mega ? " show" : ""}`}>
               <div className="mega-grid">
                 {capabilities.map((c) => (
-                  <Link key={c.slug} href={`/services#${c.slug}`} className="mega-item" onClick={close}>
+                  <Link key={c.slug} href={consultingFor(c.slug) ? `/consulting/${consultingFor(c.slug)!.slug}` : `/services#${c.slug}`} className="mega-item" onClick={close}>
                     <span className="t-title">{c.title}</span>
                     <span className="muted">{c.deliverables[0]}</span>
                   </Link>
                 ))}
               </div>
-              <Link href="/services" className="mega-all" onClick={close}>All services</Link>
+              <div style={{ display: "flex", flexWrap: "wrap", gap: 24 }}><Link href="/consulting" className="mega-all" onClick={close}>Find the consultant you need</Link><Link href="/consulting/vendor-selection-consultant" className="mega-all" onClick={close}>Vendor selection and negotiation</Link><Link href="/services" className="mega-all" onClick={close}>All services</Link></div>
             </div>
           </div>
           {links.map((l) => (
@@ -70,7 +71,7 @@ export default function Navbar() {
 
       <nav id="mobile-nav" aria-label="Mobile" className={`mobile-nav${open ? " show" : ""}`} aria-hidden={!open}>
         <div className="wrap mobile-inner">
-          {[{ href: "/services", label: "Services" }, ...links].map((l, i) => (
+          {[{ href: "/services", label: "Services" }, { href: "/consulting", label: "Consulting" }, ...links].map((l, i) => (
             <Link key={l.href} href={l.href} onClick={close} tabIndex={open ? 0 : -1} className="mobile-link" style={{ transitionDelay: open ? `${80 + i * 50}ms` : "0ms" }}>
               {l.label}
             </Link>

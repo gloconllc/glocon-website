@@ -309,3 +309,5 @@ img, svg, video, canvas { max-width: 100%; }
 .agent-person { border: 2px solid var(--ember); }
 @media (max-width: 900px) { .agent-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); } .agent-step:nth-child(2)::after { display: none; } }
 @media (max-width: 560px) { .agent-steps, .agent-fork { grid-template-columns: minmax(0, 1fr); } .agent-step::after { display: none; } }
+.example-note { font-size: 14px; line-height: 1.55; color: var(--ink); padding: 12px 14px; border-left: 3px solid var(--cobalt); background: color-mix(in srgb, var(--cobalt) 6%, transparent); border-radius: 0 6px 6px 0; }
+.dark .example-note { color: var(--paper); }

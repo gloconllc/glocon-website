@@ -5,6 +5,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import BackToTop from "@/components/BackToTop";
 import { Analytics } from "@vercel/analytics/next";
+import { consulting } from "@/lib/consulting";
 
 // Fonts are self-hosted (SIL Open Font License) so builds never depend on downloading from Google Fonts.
 const sora = localFont({ src: [{ path: "./fonts/sora-latin-600-normal.woff2", weight: "600", style: "normal" }], variable: "--font-sora", display: "swap" });
@@ -27,10 +28,18 @@ export const metadata: Metadata = {
     template: "%s | GloCon Solutions",
   },
   description:
-    "GloCon Solutions is a minority-owned consultancy in Saint Louis, Missouri and Laguna Beach, California, connecting data, AI, and governance so leadership teams can act on what their data shows.",
+    "GloCon Solutions is a minority-owned AI, business intelligence, data governance, and cybersecurity consulting firm in Saint Louis, Missouri and Laguna Beach, California. We build AI strategies, custom AI agents and apps, dashboards, data catalogs, security programs, and vendor selections for organizations of every size.",
+  keywords: [
+    "AI consultant", "AI strategy consultant", "AI agent development", "custom AI apps", "business intelligence consultant",
+    "BI consultant", "data governance consultant", "data catalog", "data dictionary", "cybersecurity consultant",
+    "third-party risk management", "IT strategy consultant", "Microsoft 365 consultant", "vendor selection consultant",
+    "technology vendor negotiation", "tourism analytics consultant", "economic impact analysis", "minority-owned consulting firm",
+    "Orange County consultant", "Saint Louis consultant", "GloCon Solutions",
+  ],
+  category: "Technology consulting",
   openGraph: {
-    title: "GloCon Solutions",
-    description: "Business intelligence that tells the story behind the data.",
+    title: "GloCon Solutions | AI, BI, data, and cybersecurity consultants",
+    description: "AI strategy, custom agents and apps, business intelligence, data governance, cybersecurity, and vendor selection for organizations of every size.",
     url: "https://gloconsolutions.com",
     siteName: "GloCon Solutions",
     type: "website",
@@ -43,6 +52,7 @@ const expertise = [
   "Artificial intelligence strategy", "AI readiness assessment", "AI enablement and training", "Workflow automation", "Custom AI assistants and chatbots", "AI agents and custom applications", "Decision automation", "Statistical decision modeling", "AI search visibility", "ChatGPT, Claude, and Copilot implementation", "ChatGPT advertising and AI campaign measurement",
   "Cybersecurity strategy", "Cybersecurity governance", "Third-party risk management", "IT strategy", "Vendor selection",
   "Tourism and destination analytics", "Economic impact analysis",
+  "Data catalogs", "Personal AI executive assistants", "Microsoft 365 administration", "Database administration", "Release management", "Quality assurance", "Project management", "Vendor negotiation", "Technology needs assessments",
 ];
 const orgJsonLd = {
   "@context": "https://schema.org",
@@ -65,6 +75,14 @@ const orgJsonLd = {
       email: "John.Picou@gloconsolutions.com",
       telephone: "+1-949-309-1826",
       knowsAbout: expertise,
+      hasOfferCatalog: {
+        "@type": "OfferCatalog",
+        name: "Consulting services",
+        itemListElement: consulting.map((c) => ({
+          "@type": "Offer",
+          itemOffered: { "@type": "Service", name: c.search, url: `${SITE}/consulting/${c.slug}`, description: c.answer },
+        })),
+      },
       founder: [{ "@id": `${SITE}/#john-picou` }, { "@id": `${SITE}/#michael-stewart` }],
       employee: [{ "@id": `${SITE}/#john-picou` }, { "@id": `${SITE}/#michael-stewart` }],
     },
@@ -95,7 +113,7 @@ const orgJsonLd = {
       url: `${SITE}/experience`,
       sameAs: ["https://www.linkedin.com/in/michaelstewart2/"],
       email: "Michael.stewart@gloconsolutions.com",
-      knowsAbout: ["Cybersecurity", "IT security leadership", "Third-party risk management", "IT governance", "Release management"],
+      knowsAbout: ["Cybersecurity", "IT security leadership", "Third-party risk management", "IT governance", "Release management", "Quality assurance", "Project management", "Threat detection", "Compliance programs", "Technology needs assessments"],
       hasCredential: { "@type": "EducationalOccupationalCredential", name: "Certified Third Party Risk Professional (CTPRP)" },
       knowsLanguage: ["English", "Spanish"],
       alumniOf: [
