@@ -162,7 +162,7 @@ export const results = [
   { value: "140,000", text: "records repaired: 60,000 duplicates removed and 80,000 completed with accurate data", sector: "Data integrity", slug: "data-governance-consultant", key: false },
   { value: "$107,000", text: "saved by migrating to a new data management platform", sector: "Data architecture", slug: "data-governance-consultant", key: false },
   { value: "Millions", text: "of geolocation records and data points turned into visitor and market intelligence", sector: "Tourism analytics", slug: "tourism-analytics-consultant", key: false },
-  { value: "165,000", text: "monthly visitors served by an AI content platform", sector: "AI strategy", slug: "ai-consultant", key: true },
+  { value: "Every month", text: "an AI content platform serving a continuous stream of visitors, kept current with governed data", sector: "AI strategy", slug: "ai-consultant", key: true },
   { value: "Org-wide", text: "AI rollout with connectors, written guardrails, and weekly hands-on training", sector: "AI strategy", slug: "ai-consultant", key: false },
   { value: "Agents", text: "and apps built to run real work, from a personal executive assistant to a data catalog concierge", sector: "AI agents and apps", slug: "ai-agent-development", key: false },
   { value: "20%", text: "lower IT risk level, clearing the way for national accreditation", sector: "Cybersecurity", slug: "cybersecurity-consultant", key: false },
