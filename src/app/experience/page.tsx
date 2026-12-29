@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { PageHero, CtaBand } from "@/components/ui";
-import { people, results, resultsNote } from "@/lib/content";
+import { people, resultsNote } from "@/lib/content";
+import TrackRecord from "@/components/TrackRecord";
 
 export const metadata: Metadata = {
   title: "Leadership: John Picou and Michael Stewart",
@@ -40,18 +41,10 @@ export default function Leadership() {
           ))}
         </div>
       </section>
-      <section className="dark band">
+      <section className="dark band" id="track-record" style={{ scrollMarginTop: 80 }}>
         <div className="wrap">
           <h2 className="t-display" style={{ marginBottom: 48 }}>What our founders have delivered</h2>
-          <div className="results-grid">
-            {results.map((r) => (
-              <div key={r.value + r.text} className="result">
-                <span className="t-display" style={{ color: r.key ? "var(--signal)" : "var(--paper)", whiteSpace: "nowrap" }}>{r.value}</span>
-                <p>{r.text}</p>
-                <span className="t-label">{r.sector}</span>
-              </div>
-            ))}
-          </div>
+          <TrackRecord />
           <p className="t-small" style={{ marginTop: 24 }}>{resultsNote}</p>
         </div>
       </section>

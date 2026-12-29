@@ -1,6 +1,7 @@
 import Link from "next/link";
 import HeroField from "@/components/HeroField";
 import Counter from "@/components/Counter";
+import TrackRecord from "@/components/TrackRecord";
 import MiniViz from "@/components/MiniViz";
 import Reveal from "@/components/Reveal";
 import SegmentDotPlot from "@/components/charts/SegmentDotPlot";
@@ -181,15 +182,8 @@ export default function Home() {
       <section className="dark band">
         <div className="wrap">
           <SectionHead eyebrow="Track record" title="What our founders have delivered" />
-          <div className="results-grid">
-            {results.map((r) => (
-              <div key={r.value + r.text} className="result">
-                <span className="t-display" style={{ color: r.key ? "var(--signal)" : "var(--paper)", whiteSpace: "nowrap" }}><Counter value={r.value} /></span>
-                <p>{r.text}</p>
-                <span className="t-label">{r.sector}</span>
-              </div>
-            ))}
-          </div>
+          <TrackRecord perPillar={2} />
+          <p style={{ marginTop: 32 }}><Link href="/experience#track-record" className="btn btn-primary">See the full track record</Link></p>
           <p className="t-small" style={{ marginTop: 24 }}>{resultsNote}</p>
         </div>
       </section>

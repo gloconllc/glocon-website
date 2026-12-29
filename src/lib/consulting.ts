@@ -5,6 +5,7 @@
 export type ConsultingService = { name: string; what: string; example: string };
 export type ConsultingPage = {
   slug: string;
+  pillar: string;
   capability?: string;
   search: string; // the phrase people use when they look for this help
   title: string;
@@ -20,6 +21,7 @@ export type ConsultingPage = {
 export const consulting: ConsultingPage[] = [
   {
     slug: "ai-consultant",
+    pillar: "AI strategy and adoption",
     capability: "ai-enablement",
     search: "AI consultant",
     title: "AI consultant: AI strategy, readiness, and safe adoption",
@@ -51,6 +53,7 @@ export const consulting: ConsultingPage[] = [
   },
   {
     slug: "ai-agent-development",
+    pillar: "AI agents and apps",
     capability: "agents-apps",
     search: "AI agent developer",
     title: "AI agent and custom app development: automate processes and decisions",
@@ -81,6 +84,7 @@ export const consulting: ConsultingPage[] = [
   },
   {
     slug: "business-intelligence-consultant",
+    pillar: "Business intelligence",
     capability: "business-intelligence",
     search: "business intelligence consultant",
     title: "Business intelligence consultant: dashboards, KPIs, and forecasting",
@@ -111,6 +115,7 @@ export const consulting: ConsultingPage[] = [
   },
   {
     slug: "data-governance-consultant",
+    pillar: "Data governance, catalogs, and integrity",
     capability: "data-architecture",
     search: "data governance consultant",
     title: "Data governance consultant: data catalogs, dictionaries, quality, and pipelines",
@@ -141,6 +146,7 @@ export const consulting: ConsultingPage[] = [
   },
   {
     slug: "cybersecurity-consultant",
+    pillar: "Cybersecurity, risk, and compliance",
     capability: "cybersecurity",
     search: "cybersecurity consultant",
     title: "Cybersecurity consultant: risk assessments, policy, and third-party risk",
@@ -171,6 +177,7 @@ export const consulting: ConsultingPage[] = [
   },
   {
     slug: "technology-strategy-consultant",
+    pillar: "IT strategy and delivery",
     capability: "it-strategy",
     search: "IT strategy consultant",
     title: "Technology and IT strategy consultant: Microsoft 365, delivery, and modernization",
@@ -201,6 +208,7 @@ export const consulting: ConsultingPage[] = [
   },
   {
     slug: "vendor-selection-consultant",
+    pillar: "Vendor selection and negotiation",
     search: "vendor selection and negotiation consultant",
     title: "Vendor selection and negotiation consultant: find, compare, and contract technology",
     h1: "Vendor selection and negotiation that finds the right fit",
@@ -229,6 +237,7 @@ export const consulting: ConsultingPage[] = [
   },
   {
     slug: "tourism-analytics-consultant",
+    pillar: "Tourism and economic impact",
     capability: "destination-intelligence",
     search: "tourism data and destination analytics consultant",
     title: "Tourism analytics consultant: destination, hotel, and economic impact intelligence",
