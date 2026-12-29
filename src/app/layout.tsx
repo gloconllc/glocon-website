@@ -95,8 +95,13 @@ const orgJsonLd = {
       url: `${SITE}/experience`,
       sameAs: ["https://www.linkedin.com/in/johnpicou/"],
       email: "John.Picou@gloconsolutions.com",
-      knowsAbout: ["Business intelligence", "Data architecture", "Data governance", "AI strategy", "AI enablement", "AI agents and custom applications", "Statistical decision modeling", "Tourism analytics", "Economic impact analysis"],
+      knowsAbout: ["Business intelligence", "Data architecture", "Data governance", "AI strategy", "AI enablement", "AI agents and custom applications", "Statistical decision modeling", "Tourism analytics", "Economic impact analysis", "Geospatial analytics", "Database administration", "Predictive analytics", "Data engineering"],
       memberOf: { "@type": "Organization", name: "Travel and Tourism Research Association (TTRA)", description: "Board of Directors" },
+      hasCredential: [
+        { "@type": "EducationalOccupationalCredential", name: "MCSE: Data Management and Analytics (Microsoft)" },
+        { "@type": "EducationalOccupationalCredential", name: "Executive Decision Making with Data Science (UC Berkeley Haas Executive Education)" },
+        { "@type": "EducationalOccupationalCredential", name: "ITIL v3 Foundations" },
+      ],
       alumniOf: [
         { "@type": "CollegeOrUniversity", name: "Thunderbird School of Global Management" },
         { "@type": "CollegeOrUniversity", name: "Arizona State University" },

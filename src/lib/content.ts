@@ -156,16 +156,19 @@ export const results = [
   { value: "16 years", text: "building data, analytics, AI, and technology systems that leaders use to decide", sector: "Business intelligence and AI", key: true },
   { value: "1,000s", text: "of datasets integrated, cleaned, and governed across several data industries", sector: "Data engineering", key: false },
   { value: "Millions", text: "of geolocation records and data points turned into location intelligence", sector: "Geospatial analytics", key: false },
-  { value: "2,000+", text: "production databases run for 24/7 emergency and surgical systems", sector: "Healthcare", key: false },
-  { value: "$107,000", text: "saved through a database platform migration", sector: "Child welfare", key: false },
-  { value: "40%", text: "under budget on a multi-location technology unification", sector: "Child welfare", key: false },
+  { value: "$250,000+", text: "saved by cutting a three-building consolidation project about 40% through negotiation", sector: "Child welfare", key: true },
+  { value: "$200,000+", text: "saved through budget forecasting that cut unnecessary spending 15%", sector: "Child welfare", key: false },
+  { value: "$107,000", text: "saved by migrating to a new data management platform", sector: "Child welfare", key: false },
+  { value: "20%", text: "lower IT risk level, clearing the way for national accreditation", sector: "Child welfare", key: false },
+  { value: "30+", text: "data sources centralized so every department could retrieve its own data", sector: "Destination marketing", key: false },
+  { value: "50%", text: "less third-party IT support after launching an internal help desk", sector: "Destination marketing", key: false },
   { value: "165,000", text: "monthly visitors served by an AI content platform", sector: "Destination marketing", key: true },
   { value: "20+ years", text: "in information technology, including six years leading IT security at a national provider", sector: "Cybersecurity", key: false },
   { value: "100+", text: "applications released to production through the software development life cycle", sector: "Telecommunications", key: false },
 ];
 
 export const resultsNote =
-  "Highlights from the founders' careers, as stated by the founders and listed on their LinkedIn profiles (December 2026). Employer and client names are withheld.";
+  "Highlights from the founders' careers, from their resumes, LinkedIn profiles, and statements (December 2026). Employer and client names are withheld.";
 
 export const people = [
   {
@@ -175,14 +178,21 @@ export const people = [
       "John has spent 16 years connecting data, AI, and governance into decision-ready intelligence across healthcare, child welfare, agriculture, destination marketing, and technology. He has integrated thousands of datasets and millions of geolocation data points, and serves on the TTRA Board of Directors.",
     full: [
       "John leads GloCon's business intelligence, data architecture, and AI practice. He calls his approach an Enterprise Operating System: data pipelines, AI models, governance structures, and operational processes connected into one intelligence framework.",
-      "Across his career he has integrated, cleaned, and governed thousands of datasets in several data industries, and turned millions of geolocation records and data points into location intelligence. In healthcare, he managed more than 2,000 production databases supporting 24/7 emergency and surgical systems. In child welfare, he restored reporting integrity, reduced annual budget overages by 15 to 20 percent, and delivered a multi-location technology unification 40 percent under budget.",
-      "He leads data, AI, and technology strategy in destination marketing. Since June 2026, he has served on the Board of Directors of TTRA, the Travel and Tourism Research Association, representing the research, data, and technology practice.",
+      "Over 16 years he has integrated, cleaned, and governed thousands of datasets across several data industries and turned millions of geolocation records and data points into location intelligence. He started as a database administrator in agriculture and healthcare, keeping more than 2,000 production databases running for 24/7 clinical systems, and built a central database connecting every online course for a university doctoral program.",
+      "In child welfare, he led data management and business intelligence: a forecast of children served that helped secure more funding, a three-building consolidation delivered about 40% under budget, more than $200,000 in savings from budget forecasting, and a 20% lower IT risk level that cleared the way for national accreditation.",
+      "In destination marketing, he leads business intelligence and technology as one function: 30 data sources centralized for every department, an internal help desk that halved outside support costs, AI platforms and dashboards for executives and partners, and an organization-wide AI rollout. He has studied global IT development in China, Costa Rica, Brazil, Jordan, and the United Arab Emirates, served on an advisory board at UC Santa Barbara, and since June 2026 has served on the Board of Directors of TTRA, the Travel and Tourism Research Association.",
     ],
+
     creds: [
       "Master of Global Management, Thunderbird School of Global Management",
       "M.S., Global Technology and Development, Arizona State University",
       "MBA and M.A., Information Technology Management, Webster University",
       "B.S., Management Information Systems, Harris-Stowe State University",
+      "Executive Decision Making with Data Science, UC Berkeley Haas Executive Education",
+      "MCSE: Data Management and Analytics, Microsoft",
+      "Data Engineering and Python, DataCamp",
+      "ITIL v3 Foundations",
+      "CompTIA A+",
     ],
   },
   {
