@@ -44,6 +44,10 @@ const faqs = [
     a: "Yes. We build AI assistants that answer from your own documents and data, set up ChatGPT, Claude, and Copilot for business use, run and measure ads inside ChatGPT, and improve how search engines and AI assistants find and cite your website.",
   },
   {
+    q: "Can GloCon build custom AI agents and apps?",
+    a: "Yes. We build agents and applications that automate processes, workflows, and selections, from a personal executive assistant to data catalog and governance agents and customer-facing apps. Each decision is scored with statistical methods and proven algorithms, carries a confidence level, and goes to a person when the evidence is not strong enough.",
+  },
+  {
     q: "Do you offer cybersecurity assessments?",
     a: "Yes. We review controls such as multifactor sign-in, patching, backups, and access, map them to the frameworks your industry answers to, and build a plan leadership can follow and fund.",
   },
@@ -100,7 +104,7 @@ export default function Home() {
       {/* Practices */}
       <section className="band">
         <div className="wrap">
-          <SectionHead eyebrow="What we do" title="Six practices. One connected system." />
+          <SectionHead eyebrow="What we do" title="Seven practices. One connected system." />
           <div>
             {capabilities.map((c) => (
               <article key={c.slug} className="practice">
@@ -177,7 +181,7 @@ export default function Home() {
             <Eyebrow>Data lab</Eyebrow>
             <h2 className="t-display">See how we turn data into a decision</h2>
             <p className="muted">
-              Explore interactive charts and a one more night calculator built with the same standards we use for clients: one question per view, a clear
+              Explore interactive charts, agent decision tools, and impact calculators built with the same standards we use for clients: one question per view, a clear
               source, and nothing that breaks on a phone.
             </p>
             <div style={{ display: "flex", gap: 16, flexWrap: "wrap" }}><Link href="/d3-visualization" className="btn btn-secondary">Open the data lab</Link><Link href="/ai-readiness" className="btn btn-secondary">Take the AI readiness self-check</Link></div>

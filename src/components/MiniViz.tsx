@@ -31,6 +31,22 @@ export default function MiniViz({ kind }: { kind: string }) {
           <circle cx={160} cy={100} r={22} className="mv-key" />
         </svg>
       );
+    case "agents-apps":
+      return (
+        <svg {...common} aria-label="Agent workflow graphic: inputs flow to an agent, a confidence check, then automatic action or a person">
+          {[44, 100, 156].map((y) => <rect key={y} x={16} y={y - 12} width={40} height={24} rx={4} className="mv-a" />)}
+          {[44, 100, 156].map((y) => <path key={`f${y}`} d={`M56 ${y} C92 ${y} 92 100 118 100`} className="mv-flow" />)}
+          <rect x={118} y={78} width={52} height={44} rx={12} className="mv-key" />
+          <path d="M170 100 H196" className="mv-flow" />
+          <path d="M214 82 L232 100 L214 118 L196 100 Z" className="mv-b" />
+          <path d="M232 100 C256 100 256 52 278 52" className="mv-flow" />
+          <path d="M232 100 C256 100 256 148 278 148" className="mv-line" />
+          <circle cx={290} cy={52} r={12} className="mv-key" />
+          <circle cx={290} cy={148} r={10} className="mv-a" />
+          <path d="M60 184 H260" className="mv-line" />
+          {[0, 1, 2, 3, 4, 5, 6, 7].map((i) => <rect key={`c${i}`} x={60 + i * 25} y={176 - [4, 7, 10, 14, 18, 20, 14, 8][i]} width={18} height={[4, 7, 10, 14, 18, 20, 14, 8][i]} rx={1} className={i > 4 ? "mv-key" : "mv-a"} />)}
+        </svg>
+      );
     case "cybersecurity":
       return (
         <svg {...common} aria-label="Layered protection graphic">

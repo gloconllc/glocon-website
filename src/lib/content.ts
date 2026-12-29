@@ -60,6 +60,19 @@ export const capabilities = [
     ],
   },
   {
+    slug: "agents-apps",
+    title: "Custom agents and applications",
+    summary:
+      "AI agents and purpose-built apps that run your processes, workflows, and selections end to end, with statistical methods and proven algorithms behind every decision.",
+    deliverables: [
+      "Personal executive assistants that triage, draft, schedule, and brief",
+      "Process and workflow agents with human approval where it matters",
+      "Decision and selection engines scored with proven statistical methods",
+      "Data catalog, governance, and quality agents",
+      "Customer-facing apps for intake, case tracking, and guided services",
+    ],
+  },
+  {
     slug: "cybersecurity",
     title: "Cybersecurity and risk",
     summary:
@@ -112,6 +125,10 @@ export const builds = [
   {
     title: "Deterministic automation where accuracy matters",
     body: "When the answer must be exact, we build rules and geometry engines, not generative guesses, and surface them through a conversational agent.",
+  },
+  {
+    title: "Decisions with a confidence level",
+    body: "Agents and apps score every choice with statistical methods and proven algorithms, show how sure they are, and hand uncertain cases to a person.",
   },
   {
     title: "AI agents on the tools you already use",
@@ -365,6 +382,16 @@ export const deliverables = [
     skills: ["Agent design", "Knowledge grounding", "Guardrails and testing"],
   },
   {
+    title: "Custom agents and applications",
+    what: "Agents and apps built around one process at a time: an executive assistant, a case tracker, a data catalog steward, a selection tool, or a guided service for your customers.",
+    skills: ["Agent and app design", "Workflow automation", "Testing and monitoring"],
+  },
+  {
+    title: "Decision and selection engines",
+    what: "Every option scored with proven methods, such as weighted scoring, confidence intervals, forecasting, and optimization, so each recommendation shows how sure it is and why.",
+    skills: ["Statistical modeling", "Optimization algorithms", "Explainable scoring"],
+  },
+  {
     title: "AI search visibility programs",
     what: "Crawler access, structured data, answer-first pages, and Google and Bing setup so AI assistants and search engines can find and cite you.",
     skills: ["Technical SEO", "Structured data", "Content strategy"],
@@ -411,6 +438,8 @@ export const pathway = [
       { name: "Organization-wide rollout", what: "A managed AI workspace with connectors, permissions, branded templates, and written guardrails." },
       { name: "Training and adoption", what: "Hands-on bootcamps, weekly sessions, office hours, and role-based guides so people use the tools well." },
       { name: "Workflow automation and agents", what: "Recurring reports, digests, approvals, and triage that run on their own, with a person approving what matters." },
+      { name: "Custom agents and applications", what: "Agents and apps that run a process end to end, from a personal executive assistant to case tracking, data catalog upkeep, and guided services, with a person approving what matters." },
+      { name: "Decision and selection engines", what: "Choices backed by statistical methods and proven algorithms, with a confidence level on every recommendation and low-confidence cases routed to a person." },
       { name: "Custom AI assistants and bots", what: "Assistants that answer from your own documents and data, for staff or customers, on your website, in Teams, or inside ChatGPT, Claude, and Copilot." },
       { name: "ChatGPT, Claude, and Copilot setup", what: "Business accounts configured and connected to your tools, with company knowledge, templates, permissions, and training so every team uses them well." },
       { name: "ChatGPT ads and AI-assisted campaigns", what: "Ads set up in ChatGPT and other AI channels, creative drafted with AI and approved by your team, and conversion tracking with a dashboard that shows what each dollar returned." },

@@ -13,15 +13,18 @@ import AutomationSavings from "@/components/charts/AutomationSavings";
 import VendorConsolidation from "@/components/charts/VendorConsolidation";
 import SpendShare from "@/components/charts/SpendShare";
 import EventImpact from "@/components/charts/EventImpact";
+import AgentFlow from "@/components/charts/AgentFlow";
+import DecisionThreshold from "@/components/charts/DecisionThreshold";
+import OptionConfidence from "@/components/charts/OptionConfidence";
 import {
   demandSeries, segments, occupancyGrid, MONTHS, DAYS,
-  phishingTrend, controlCoverage, riskShift, automationHours, vendorSpend, spendShare,
+  phishingTrend, controlCoverage, riskShift, automationHours, vendorSpend, spendShare, decisionConfidence, optionTrials,
 } from "@/lib/sampleData";
 
 export const metadata: Metadata = {
-  title: "Data lab: interactive D3 charts for cybersecurity, cost savings, and economic impact",
+  title: "Data lab: interactive charts for AI agents, cybersecurity, cost savings, and economic impact",
   description:
-    "Animated, interactive D3.js examples from GloCon Solutions: tourism demand, cybersecurity posture and risk, automation and vendor cost savings, and event economic impact calculators.",
+    "Animated, interactive D3.js examples from GloCon Solutions: tourism demand, AI agent decisions and confidence levels, cybersecurity posture and risk, automation and vendor cost savings, and event economic impact calculators.",
   alternates: { canonical: "/d3-visualization" },
 };
 
@@ -46,6 +49,7 @@ function SectionTitle({ id, title, lead }: { id: string; title: string; lead: st
 
 const sections = [
   { id: "demand", label: "Demand and visitors" },
+  { id: "agents", label: "Agents and decisions" },
   { id: "cyber", label: "Cybersecurity" },
   { id: "savings", label: "Cost savings" },
   { id: "impact", label: "Economic impact" },
@@ -78,6 +82,19 @@ export default function DataLab() {
                 <ExportBar name="glocon-occupancy-heatmap-sample" rows={occupancyGrid.map((c) => ({ day: DAYS[c.day], month: MONTHS[c.month], occupancy_pct: c.value }))}><OccupancyHeatmap /></ExportBar>
               </Plate>
             </div>
+          </div>
+
+          <div className="lab-section">
+            <SectionTitle id="agents" title="Agents and decisions" lead="Our agents and apps automate processes, workflows, and selections. Every choice is scored with statistical methods and proven algorithms, carries a confidence level, and goes to a person when the evidence is thin." />
+            <Plate id="agent-flow" title="How does an agent decide what to do?" note="The sequence every agent and app we build follows, from request to action.">
+              <AgentFlow />
+            </Plate>
+            <Plate id="decision-threshold" title="How much should an agent handle on its own?" note="Sample data, 436 decisions in one month by model confidence. Move the threshold.">
+              <ExportBar name="glocon-agent-confidence-sample" rows={decisionConfidence.map((d) => ({ confidence_from_pct: d.from, confidence_to_pct: d.from + 5, decisions: d.count }))}><DecisionThreshold /></ExportBar>
+            </Plate>
+            <Plate id="option-confidence" title="When is the evidence strong enough to choose?" note="Sample data, three options tested side by side. Move the number of trials to see the ranges narrow.">
+              <ExportBar name="glocon-option-confidence-sample" rows={optionTrials.map((d) => ({ option: d.option, observed_success_rate_pct: Math.round(d.rate * 100) }))}><OptionConfidence /></ExportBar>
+            </Plate>
           </div>
 
           <div className="lab-section">

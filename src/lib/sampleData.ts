@@ -86,3 +86,18 @@ export const spendShare = [
   { category: "Recreation and attractions", share: 14 },
   { category: "Local transportation", share: 11 },
 ];
+
+// ---------- Agent decision samples ----------
+// Model confidence for 436 automated decisions in one month, in 5-point bins.
+export const decisionConfidence = [
+  { from: 40, count: 6 }, { from: 45, count: 9 }, { from: 50, count: 12 }, { from: 55, count: 16 },
+  { from: 60, count: 22 }, { from: 65, count: 30 }, { from: 70, count: 40 }, { from: 75, count: 52 },
+  { from: 80, count: 66 }, { from: 85, count: 78 }, { from: 90, count: 64 }, { from: 95, count: 41 },
+];
+
+// Three options tested side by side, with the observed success rate for each.
+export const optionTrials = [
+  { option: "Option A", rate: 0.62 },
+  { option: "Option B", rate: 0.56 },
+  { option: "Option C", rate: 0.49 },
+];

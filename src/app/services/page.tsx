@@ -14,7 +14,7 @@ export default function Services() {
     <>
       <PageHero
         eyebrow="Services"
-        title="Six practices, one connected system"
+        title="Seven practices, one connected system"
         lead="Pick one practice for a focused fix, or combine them for a full intelligence platform. Every engagement is led by a founder."
       />
       <section className="band">

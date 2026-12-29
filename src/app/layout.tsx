@@ -40,7 +40,7 @@ export const metadata: Metadata = {
 const SITE = "https://gloconsolutions.com";
 const expertise = [
   "Business intelligence", "Data architecture", "Data governance", "Data dictionaries", "Data quality",
-  "Artificial intelligence strategy", "AI readiness assessment", "AI enablement and training", "Workflow automation", "Custom AI assistants and chatbots", "AI search visibility", "ChatGPT, Claude, and Copilot implementation", "ChatGPT advertising and AI campaign measurement",
+  "Artificial intelligence strategy", "AI readiness assessment", "AI enablement and training", "Workflow automation", "Custom AI assistants and chatbots", "AI agents and custom applications", "Decision automation", "Statistical decision modeling", "AI search visibility", "ChatGPT, Claude, and Copilot implementation", "ChatGPT advertising and AI campaign measurement",
   "Cybersecurity strategy", "Cybersecurity governance", "Third-party risk management", "IT strategy", "Vendor selection",
   "Tourism and destination analytics", "Economic impact analysis",
 ];
@@ -77,7 +77,7 @@ const orgJsonLd = {
       url: `${SITE}/experience`,
       sameAs: ["https://www.linkedin.com/in/johnpicou/"],
       email: "John.Picou@gloconsolutions.com",
-      knowsAbout: ["Business intelligence", "Data architecture", "Data governance", "AI strategy", "AI enablement", "Tourism analytics", "Economic impact analysis"],
+      knowsAbout: ["Business intelligence", "Data architecture", "Data governance", "AI strategy", "AI enablement", "AI agents and custom applications", "Statistical decision modeling", "Tourism analytics", "Economic impact analysis"],
       memberOf: { "@type": "Organization", name: "Travel and Tourism Research Association (TTRA)", description: "Board of Directors" },
       alumniOf: [
         { "@type": "CollegeOrUniversity", name: "Thunderbird School of Global Management" },
