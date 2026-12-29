@@ -183,7 +183,7 @@ export default function Home() {
           <SectionHead eyebrow="Track record" title="What our founders have delivered" />
           <div className="results-grid">
             {results.map((r) => (
-              <div key={r.value} className="result">
+              <div key={r.value + r.text} className="result">
                 <span className="t-display" style={{ color: r.key ? "var(--signal)" : "var(--paper)", whiteSpace: "nowrap" }}><Counter value={r.value} /></span>
                 <p>{r.text}</p>
                 <span className="t-label">{r.sector}</span>

@@ -158,6 +158,7 @@ export const steps = [
 export const results = [
   { value: "16 years", text: "of building business intelligence: dashboards, KPI frameworks, and executive reporting", sector: "Business intelligence", slug: "business-intelligence-consultant", key: true },
   { value: "$200,000+", text: "saved through budget forecasting that cut unnecessary spending 15%", sector: "Business intelligence", slug: "business-intelligence-consultant", key: false },
+  { value: "34+", text: "SQL reports built for network operations at a national telecommunications provider", sector: "Business intelligence", slug: "business-intelligence-consultant", key: false },
   { value: "1,000s", text: "of datasets integrated, cleaned, and governed across several data industries", sector: "Data governance", slug: "data-governance-consultant", key: true },
   { value: "30+", text: "data sources centralized, each with a named data steward, so every department retrieves its own data", sector: "Data governance", slug: "data-governance-consultant", key: false },
   { value: "140,000", text: "records repaired: 60,000 duplicates removed and 80,000 completed with accurate data", sector: "Data integrity", slug: "data-governance-consultant", key: false },
@@ -168,8 +169,13 @@ export const results = [
   { value: "Agents", text: "and apps built to run real work, from a personal executive assistant to a data catalog concierge", sector: "AI agents and apps", slug: "ai-agent-development", key: false },
   { value: "20%", text: "lower IT risk level, clearing the way for national accreditation", sector: "Cybersecurity", slug: "cybersecurity-consultant", key: false },
   { value: "6 years", text: "leading IT security at a national telecommunications and cable provider", sector: "Cybersecurity", slug: "cybersecurity-consultant", key: false },
+  { value: "CTPRP", text: "Certified Third Party Risk Professional, assessing the security risk of vendors and suppliers", sector: "Third-party risk", slug: "cybersecurity-consultant", key: false },
+  { value: "SOX", text: "compliance validated through system testing on production servers", sector: "Compliance", slug: "cybersecurity-consultant", key: false },
   { value: "50%", text: "less outside IT support after launching an internal help desk", sector: "IT strategy", slug: "technology-strategy-consultant", key: false },
   { value: "100+", text: "applications released to production through the software development life cycle", sector: "IT strategy", slug: "technology-strategy-consultant", key: false },
+  { value: "100+", text: "branch office installations and moves coordinated for a national financial services firm", sector: "IT strategy", slug: "technology-strategy-consultant", key: false },
+  { value: "About 50", text: "defects caught in medical device firmware, hardware, and software before clinical validation", sector: "Quality assurance", slug: "technology-strategy-consultant", key: false },
+  { value: "15 years", text: "advising city government and schools on technology needs, requirements, and projects run to closure", sector: "IT strategy", slug: "technology-strategy-consultant", key: false },
   { value: "$250,000+", text: "saved by negotiating a three-building consolidation about 40% under budget", sector: "Vendor negotiation", slug: "vendor-selection-consultant", key: true },
 ];
 
@@ -209,9 +215,10 @@ export const people = [
     short:
       "Michael brings more than 20 years in information technology, including six years leading IT security at a national telecommunications provider. He is a Certified Third Party Risk Professional.",
     full: [
-      "Michael leads GloCon's cybersecurity, IT governance, and risk practice. His career spans infrastructure, quality assurance, release management, data analytics, and security leadership.",
-      "From 2017 to 2023, he was senior manager of IT security at a national telecommunications and cable provider. He has also worked in pharmaceuticals, managed healthcare, medical devices, and financial services, and guided more than 100 applications to production as a release manager.",
-      "Since 2011, he has advised municipal and education clients independently, assessing technology needs, gathering requirements, and running projects from initiation through closure. He speaks Spanish.",
+      "Michael leads GloCon's cybersecurity, IT governance, and risk practice. His career spans infrastructure, quality assurance, release management, data analytics, and security leadership, with more than 20 years in information technology.",
+      "From 2017 to 2023, he was senior manager of IT security at a national telecommunications and cable provider. Earlier, at a national telecommunications company, he managed releases for more than 100 applications, built more than 34 SQL reports for network operations, and led defect management and trend analysis.",
+      "He has worked across pharmaceuticals as a senior business systems analyst, managed healthcare as a data analyst reconciling core data, medical devices as a test engineer validating clinical software, financial services as a quality assurance analyst and installation coordinator for more than 100 branch offices, and government finance systems as a technical analyst.",
+      "Since 2011, he has advised municipal and education clients independently, assessing technology needs, gathering requirements, and running projects from initiation through closure. He is a Certified Third Party Risk Professional and speaks Spanish.",
     ],
     creds: [
       "M.S., Cybersecurity, Webster University",

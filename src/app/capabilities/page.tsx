@@ -28,7 +28,7 @@ export default function CapabilityStatement() {
           <div style={{ display: "grid", gap: 24, alignContent: "start" }}>
             <div>
               <h2 className="t-title" style={{ marginBottom: 12 }}>Founder track record</h2>
-              <ul style={{ margin: 0, paddingLeft: 20 }}>{results.map((r) => <li key={r.value}><strong>{r.value}</strong> {r.text} <span className="muted">({r.sector})</span></li>)}</ul>
+              <ul style={{ margin: 0, paddingLeft: 20 }}>{results.map((r) => <li key={r.value + r.text}><strong>{r.value}</strong> {r.text} <span className="muted">({r.sector})</span></li>)}</ul>
               <p className="t-small" style={{ marginTop: 8 }}>{resultsNote}</p>
             </div>
             <div>

@@ -113,7 +113,7 @@ export default async function ConsultingPage({ params }: { params: Promise<{ slu
             </div>
             <div className="results-grid">
               {results.filter((r) => r.slug === c.slug).map((r) => (
-                <div key={r.value} className="result">
+                <div key={r.value + r.text} className="result">
                   <span className="t-display" style={{ color: r.key ? "var(--signal)" : "var(--paper)", whiteSpace: "nowrap" }}>{r.value}</span>
                   <p>{r.text}</p>
                   <span className="t-label">{r.sector}</span>
