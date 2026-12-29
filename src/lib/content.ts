@@ -178,6 +178,7 @@ export const resultsNote =
 export const people = [
   {
     name: "John Picou",
+    linkedin: "https://www.linkedin.com/in/johnpicou/",
     tags: ["Co-founder", "BI, data, and AI"],
     short:
       "John has spent 16 years connecting data, AI, and governance into decision-ready intelligence across healthcare, child welfare, agriculture, destination marketing, and technology. He has integrated thousands of datasets and millions of geolocation data points, and serves on the TTRA International Board of Directors and the GWTTRA board.",
