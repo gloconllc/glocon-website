@@ -49,6 +49,10 @@ const faqs = [
     a: "Yes. We build agents and applications that automate processes, workflows, and selections, from a personal executive assistant to data catalog and governance agents and customer-facing apps. Each decision is scored with statistical methods and proven algorithms, carries a confidence level, and goes to a person when the evidence is not strong enough.",
   },
   {
+    q: "Does GloCon build AI strategies for destination marketing organizations?",
+    a: "Yes. We take destination organizations from curious about AI to running it every day: a readiness assessment, an organization-wide strategy, a governed data foundation, and a set of agents, each owning one job, such as data requests, board reports, event impact, group leads, and visitor questions.",
+  },
+  {
     q: "Do you offer cybersecurity assessments?",
     a: "Yes. We review controls such as multifactor sign-in, patching, backups, and access, map them to the frameworks your industry answers to, and build a plan leadership can follow and fund.",
   },

@@ -234,23 +234,27 @@ export const consulting: ConsultingPage[] = [
     title: "Tourism analytics consultant: destination, hotel, and economic impact intelligence",
     h1: "Tourism and destination analytics boards can read in minutes",
     answer:
-      "GloCon Solutions provides tourism and destination analytics for destination marketing organizations, tourism improvement districts, venues, and hotels: visitor and lodging dashboards, feeder-market analysis, length-of-stay and economic impact models, event impact reporting, and weekly intelligence packages for boards. Our BI lead serves on the International Board of Directors of the Travel and Tourism Research Association and on the GWTTRA board.",
+      "GloCon Solutions provides tourism and destination analytics for destination marketing organizations, tourism improvement districts, venues, and hotels: visitor and lodging dashboards, feeder-market analysis, length-of-stay and economic impact models, event impact reporting, and weekly intelligence packages for boards, plus AI strategy and AI agent systems built for destination teams. Our BI lead serves on the International Board of Directors of the Travel and Tourism Research Association and on the GWTTRA board.",
     signs: [
       "Your board wants proof of the return on tourism funding",
       "Lodging, visitor, and spend data sit in separate vendor reports",
       "You need an event or length-of-stay impact estimate",
       "You want a weekly intelligence package without building it by hand",
+      "Your team wants AI, but each department is experimenting on its own",
     ],
     services: [
       { name: "Destination dashboards", what: "Lodging, visitor, web, and spend data in one board-ready view.", example: "For example: a destination pulse dashboard that combines hotel performance, visitor origin, and campaign results." },
       { name: "Feeder-market and segment analysis", what: "Where visitors come from, how long they stay, and what they spend.", example: "For example: a segment view showing that long-haul and international visitors stay longest." },
       { name: "Economic impact models", what: "Direct spend, ripple effects, taxes, and jobs, with sourced inputs.", example: "For example: an event impact calculator for attendees, nights, and daily spend. Try it in our data lab." },
       { name: "Weekly intelligence packages", what: "Newsletter, PDF, and live dashboard updated on a schedule.", example: "For example: a weekly report to a destination executive assembled from automated data feeds." },
+      { name: "AI strategy for destination organizations", what: "A readiness assessment and an organization-wide AI plan built around how a destination team actually works.", example: "For example: interviews with every department, a readiness score, and a plan that names the first five jobs to automate." },
+      { name: "AI agent systems for destinations", what: "A coordinated set of agents, each owning one operational job, on a shared and governed data foundation.", example: "For example: agents for data requests, board reporting, event impact, group leads, listings, and visitor questions, with a person approving what goes out." },
     ],
     tools: ["Lodging performance data", "Visitor location data", "Web analytics", "Tourism economic models", "Power BI and D3"],
     lead: "Led by John Picou, member of the TTRA International Board of Directors and the GWTTRA board.",
     faqs: [
       { q: "Do you work with tourism improvement districts?", a: "Yes. We build reporting for districts, destination organizations, venues, and hotels, sized to the budget." },
+      { q: "Can you build an AI strategy for a destination marketing organization?", a: "Yes. We assess readiness, write the strategy, connect the data, and build a set of agents, each owning one job, such as data requests, board reports, event impact, group leads, and visitor questions, with guardrails and staff training." },
       { q: "Can you estimate the economic impact of an event?", a: "Yes. We build impact estimates from attendance, nights, and spending, with every input sourced and every assumption written down." },
     ],
   },

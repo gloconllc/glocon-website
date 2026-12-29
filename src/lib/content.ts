@@ -414,6 +414,11 @@ export const deliverables = [
     skills: ["Agent and app design", "Workflow automation", "Testing and monitoring"],
   },
   {
+    title: "AI operating systems for destination organizations",
+    what: "One AI strategy and a coordinated set of agents, each owning one operational job, from data requests and board reports to event impact, group leads, and visitor questions.",
+    skills: ["AI strategy", "Agent design", "Tourism data"],
+  },
+  {
     title: "Decision and selection engines",
     what: "Every option scored with proven methods, such as weighted scoring, confidence intervals, forecasting, and optimization, so each recommendation shows how sure it is and why.",
     skills: ["Statistical modeling", "Optimization algorithms", "Explainable scoring"],
