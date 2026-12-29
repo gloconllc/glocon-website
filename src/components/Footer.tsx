@@ -47,6 +47,7 @@ export default function Footer() {
                 <span style={{ fontWeight: 600 }}>{c.name}</span>
                 <a href={c.phoneHref} style={{ textDecoration: "none" }}>{c.phone}</a>
                 <a href={`mailto:${c.email}`} style={{ textDecoration: "none", overflowWrap: "anywhere" }}>{c.email}</a>
+                <a href={c.linkedin} target="_blank" rel="noopener noreferrer" style={{ textDecoration: "none" }}>LinkedIn</a>
               </div>
             ))}
           </div>

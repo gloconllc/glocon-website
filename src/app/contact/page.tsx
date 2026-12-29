@@ -26,6 +26,7 @@ export default function Contact() {
                 <p className="t-label">{c.role}</p>
                 <a href={c.phoneHref} style={{ marginTop: 8 }}>{c.phone}</a>
                 <a href={`mailto:${c.email}`} style={{ overflowWrap: "anywhere" }}>{c.email}</a>
+                <a href={c.linkedin} target="_blank" rel="noopener noreferrer" className="text-link">{c.name} on LinkedIn</a>
               </div>
             ))}
           </div>

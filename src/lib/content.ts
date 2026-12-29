@@ -12,6 +12,7 @@ export const contacts = [
   },
   {
     name: "Michael Stewart",
+    linkedin: "https://www.linkedin.com/in/michaelstewart2/",
     role: "Co-founder, cybersecurity and risk",
     phone: "314-514-5133",
     phoneHref: "tel:3145145133",

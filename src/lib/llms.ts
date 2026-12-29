@@ -16,7 +16,7 @@ GloCon takes small and large work: one dashboard, one automation, or one assessm
 `;
 
 const founders = `## Founders
-${people.map((p) => `- ${p.name} (${p.tags.join(", ")}): ${p.short} Education: ${p.creds.join("; ")}.`).join("\n")}
+${people.map((p) => `- ${p.name} (${p.tags.join(", ")}), LinkedIn ${p.linkedin}: ${p.short} Education: ${p.creds.join("; ")}.`).join("\n")}
 `;
 
 export function llmsShort() {

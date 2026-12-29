@@ -45,6 +45,7 @@ export default function CapabilityStatement() {
           {people.map((p, i) => (
             <div key={p.name} className="card" style={{ display: "grid", gap: 8 }}>
               <h2 className="t-title">{p.name}</h2>
+              {p.linkedin && <a href={p.linkedin} target="_blank" rel="noopener noreferrer" className="text-link">{p.linkedin.replace("https://www.", "")}</a>}
               <p className="t-label">{p.tags.join(", ")}</p>
               <p>{p.short}</p>
               <p className="t-small">{contacts[i].phone} · {contacts[i].email}</p>
